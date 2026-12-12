@@ -1,0 +1,33 @@
+table 'Page 2 - View Mode Slicer'
+	lineageTag: f0b4b3e9-9261-4a31-b550-9faa074c1771
+
+	column View
+		lineageTag: 57182c73-451c-4db2-b1ce-94edf55c1fcf
+		isNameInferred
+		sourceColumn: [View]
+		sortByColumn: Sort
+
+	column Sort
+		lineageTag: bcf808ae-ec6f-4c49-ae56-d2384717cbf1
+		isNameInferred
+		sourceColumn: [Sort]
+
+	column Icon
+		lineageTag: ba3c98dd-22da-4d6d-bcba-546c06c6661d
+		isNameInferred
+		sourceColumn: [Icon]
+
+	partition 'Page 2 - View Mode Slicer' = calculated
+		mode: import
+		source =
+				
+				DATATABLE(
+				    "View", STRING,
+				    "Icon", STRING,
+				    "Sort", INTEGER,
+				    {
+				        { "Waffle", "⊞", 1 },
+				        { "Table",  "☰", 2 }
+				    }
+				)
+

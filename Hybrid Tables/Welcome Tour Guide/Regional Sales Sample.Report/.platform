@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Regional Sales Sample"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3fcb8d9f-2a3d-9c7b-48f9-6562f76cd3e5"
+  }
+}

@@ -1,0 +1,24 @@
+table 'Page 3 - Trade Flow Slicer'
+	lineageTag: fba7ad18-d2f9-4837-8d4b-6c576219aec5
+
+	column 'Trade Flow'
+		dataType: string
+		lineageTag: d452f0f9-c646-4bd5-ab33-fab2ddd9e7e4
+		summarizeBy: none
+		sourceColumn: Trade Flow
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Page 3 - Trade Flow Slicer' = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i45W8swtyC8qUYrViVZyrYAwYwE=", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#"Trade Flow" = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Trade Flow", type text}})
+				in
+				    #"Changed Type"
+
+	changedProperty = Name
+
+	annotation PBI_ResultType = Table
+

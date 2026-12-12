@@ -1,0 +1,242 @@
+table Countries
+	lineageTag: 974970f8-ab22-41b6-9b49-891679fe16f0
+
+	column name
+		dataType: string
+		isHidden
+		lineageTag: a62ec5ae-7791-4758-a2f4-5be2b944bb65
+		summarizeBy: none
+		sourceColumn: name
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column alpha-2
+		dataType: string
+		isHidden
+		lineageTag: 59e4493e-e050-49b7-9c2f-e107b54b40b8
+		summarizeBy: none
+		sourceColumn: alpha-2
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column alpha-3
+		dataType: string
+		isHidden
+		lineageTag: 76e64880-f9cc-4557-aaf8-42a20fc83375
+		summarizeBy: none
+		sourceColumn: alpha-3
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		isHidden
+		lineageTag: 56808f1a-db2a-4c46-a246-154340cba919
+		summarizeBy: none
+		sourceColumn: region
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column sub-region
+		dataType: string
+		isHidden
+		lineageTag: 7a087dfe-d6aa-4c50-af03-632c16db3638
+		summarizeBy: none
+		sourceColumn: sub-region
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Flag URL'
+		dataType: string
+		lineageTag: 81a3aeab-45fe-4878-8e23-49f6eb4eb84f
+		summarizeBy: none
+		sourceColumn: Flag URL
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Clean display name for country
+	column Country = ```
+			
+			IF(ISBLANK('Countries'[name]), "(Unmatched)",
+			    SWITCH('Countries'[name],
+			        "China", "China",
+			        "Taiwan, Province of China", "Taiwan",
+			        "Hong Kong", "Hong Kong",
+			        "Macao", "Macao",
+			        "Korea, Democratic People's Republic of", "North Korea",
+			        "Korea, Republic of", "South Korea",
+			        "Iran, Islamic Republic of", "Iran",
+			        "Bolivia, Plurinational State of", "Bolivia",
+			        "Venezuela, Bolivarian Republic of", "Venezuela",
+			        "Moldova, Republic of", "Moldova",
+			        "Congo, Democratic Republic of the", "DR Congo",
+			        "Micronesia, Federated States of", "Micronesia",
+			        "Tanzania, United Republic of", "Tanzania",
+			        "Netherlands, Kingdom of the", "Netherlands",
+			        "Palestine, State of", "Palestine",
+			        "Russian Federation", "Russia",
+			        "United States of America", "USA",
+			        "Türkiye", "Turkey",
+			        "United Kingdom of Great Britain and Northern Ireland", "United Kingdom",
+			        "Lao People's Democratic Republic", "Laos",
+			        "Syrian Arab Republic", "Syria",
+			        "Viet Nam", "Vietnam",
+			        "Brunei Darussalam", "Brunei",
+			        "Côte d'Ivoire", "Ivory Coast",
+			        'Countries'[name]
+			    )
+			)
+			
+			```
+		lineageTag: 38085992-3a15-4838-9661-cbaa36f3b78b
+
+		changedProperty = IsHidden
+
+	/// Whether this country has data in Peach Production table
+	column 'In Production' = ```
+			
+			VAR _fao = SWITCH('Countries'[name],
+			    "Bolivia, Plurinational State of", "Bolivia (Plurinational State of)",
+			    "Taiwan, Province of China", "China, Taiwan Province of",
+			    "Hong Kong", "China, Hong Kong SAR",
+			    "Macao", "China, Macao SAR",
+			    "Korea, Democratic People's Republic of", "Democratic People's Republic of Korea",
+			    "Iran, Islamic Republic of", "Iran (Islamic Republic of)",
+			    "Netherlands, Kingdom of the", "Netherlands (Kingdom of the)",
+			    "Palestine, State of", "Palestine",
+			    "Korea, Republic of", "Republic of Korea",
+			    "Moldova, Republic of", "Republic of Moldova",
+			    "Venezuela, Bolivarian Republic of", "Venezuela (Bolivarian Republic of)",
+			    "Congo, Democratic Republic of the", "Democratic Republic of the Congo",
+			    "Micronesia, Federated States of", "Micronesia (Federated States of)",
+			    "Tanzania, United Republic of", "United Republic of Tanzania",
+			    'Countries'[name]
+			)
+			RETURN IF(COUNTROWS(FILTER('Peach Production', 'Peach Production'[Area] = _fao)) > 0, "Y", "N")
+			
+			```
+		isHidden
+		lineageTag: 9894ffa5-1b70-4255-bcc3-a35a7fc8ab44
+
+	/// Whether this country has data in Peach Trade table
+	column 'In Trade' = ```
+			
+			VAR _fao = SWITCH('Countries'[name],
+			    "Bolivia, Plurinational State of", "Bolivia (Plurinational State of)",
+			    "Taiwan, Province of China", "China, Taiwan Province of",
+			    "Hong Kong", "China, Hong Kong SAR",
+			    "Macao", "China, Macao SAR",
+			    "Korea, Democratic People's Republic of", "Democratic People's Republic of Korea",
+			    "Iran, Islamic Republic of", "Iran (Islamic Republic of)",
+			    "Netherlands, Kingdom of the", "Netherlands (Kingdom of the)",
+			    "Palestine, State of", "Palestine",
+			    "Korea, Republic of", "Republic of Korea",
+			    "Moldova, Republic of", "Republic of Moldova",
+			    "Venezuela, Bolivarian Republic of", "Venezuela (Bolivarian Republic of)",
+			    "Congo, Democratic Republic of the", "Democratic Republic of the Congo",
+			    "Micronesia, Federated States of", "Micronesia (Federated States of)",
+			    "Tanzania, United Republic of", "United Republic of Tanzania",
+			    'Countries'[name]
+			)
+			RETURN IF(COUNTROWS(FILTER('Peach Trade', 'Peach Trade'[Area] = _fao)) > 0, "Y", "N")
+			
+			```
+		isHidden
+		lineageTag: 2c1e630c-9809-4c43-8aa6-66fe832fe45e
+
+	/// Continent/region with blank fixes for Taiwan, Hong Kong, Macao
+	column Continent = ```
+			
+			IF(
+			    ISBLANK('Countries'[name]),
+			    "(Unmatched)",
+			    IF(
+			        ISBLANK('Countries'[region]) || 'Countries'[region] = "",
+			        SWITCH('Countries'[name],
+			            "Taiwan, Province of China", "Asia",
+			            "Hong Kong", "Asia",
+			            "Macao", "Asia",
+			            "Antarctica", "Antarctica",
+			            "(Unmatched)"
+			        ),
+			        'Countries'[region]
+			    )
+			)
+			
+			```
+		lineageTag: dc5060d3-b204-4550-89b0-338c71f13f72
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Official country name matching FAO/FAOSTAT naming used in fact tables
+	column 'Country Official' = ```
+			
+			SWITCH('Countries'[name],
+			    "Bolivia, Plurinational State of", "Bolivia (Plurinational State of)",
+			    "Korea, Democratic People's Republic of", "Democratic People's Republic of Korea",
+			    "Iran, Islamic Republic of", "Iran (Islamic Republic of)",
+			    "Netherlands, Kingdom of the", "Netherlands (Kingdom of the)",
+			    "Palestine, State of", "Palestine",
+			    "Korea, Republic of", "Republic of Korea",
+			    "Moldova, Republic of", "Republic of Moldova",
+			    "Venezuela, Bolivarian Republic of", "Venezuela (Bolivarian Republic of)",
+			    "Congo, Democratic Republic of the", "Democratic Republic of the Congo",
+			    "Micronesia, Federated States of", "Micronesia (Federated States of)",
+			    "Tanzania, United Republic of", "United Republic of Tanzania",
+			    'Countries'[name]
+			)
+			
+			```
+		isHidden
+		lineageTag: 374df72c-178f-4631-abd2-7b9015d822ae
+
+		changedProperty = IsHidden
+
+	/// Sub-region with blank fixes
+	column 'Sub Region' = ```
+			
+			IF(
+			    ISBLANK('Countries'[sub-region]) || 'Countries'[sub-region] = "",
+			    SWITCH('Countries'[name],
+			        "Taiwan, Province of China", "Eastern Asia",
+			        "Hong Kong", "Eastern Asia",
+			        "Macao", "Eastern Asia",
+			        BLANK()
+			    ),
+			    'Countries'[sub-region]
+			)
+			
+			```
+		lineageTag: b33844a9-c5ac-433c-ba3d-59d57ff10fd5
+
+	partition Countries = m
+		mode: import
+		source = ```
+				let
+				    // https://github.com/lukes/ISO-3166-Countries-with-Regional-Codes/blob/master/all/all.csv
+				    // 
+				    // Note this is not filtered - this is simply a list of all countries
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/lukes/ISO-3166-Countries-with-Regional-Codes/master/all/all.csv"),[Delimiter=",", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"name", type text}, {"alpha-2", type text}, {"alpha-3", type text}, {"country-code", Int64.Type}, {"iso_3166-2", type text}, {"region", type text}, {"sub-region", type text}, {"intermediate-region", type text}, {"region-code", Int64.Type}, {"sub-region-code", Int64.Type}, {"intermediate-region-code", Int64.Type}}),
+				    #"Removed Other Columns" = Table.SelectColumns(#"Changed Type",{"name", "alpha-2", "alpha-3", "region", "sub-region"}),
+				    AddFlag = Table.AddColumn(#"Removed Other Columns", "Flag URL", each "https://flagcdn.com/w40/" & Text.Lower([#"alpha-2"]) & ".png")
+				in
+				    AddFlag
+				```
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

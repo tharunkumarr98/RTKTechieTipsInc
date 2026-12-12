@@ -1,0 +1,535 @@
+{
+  "config": "{\"version\":\"5.70\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY26SU02\",\"type\":2,\"version\":{\"visual\":\"2.6.0\",\"report\":\"3.1.0\",\"page\":\"2.3.0\"}},\"customTheme\":{\"name\":\"Peach.Themee8249776197099797.json\",\"type\":1,\"version\":{\"visual\":\"2.7.0\",\"report\":\"3.2.0\",\"page\":\"2.3.1\"}}},\"activeSectionIndex\":0,\"bookmarks\":[{\"displayName\":\"Tutorial 1\",\"name\":\"19648105078183a2008e\",\"explorationState\":{\"version\":\"1.3\",\"activeSection\":\"76618377bb1c39ab0298\",\"sections\":{\"76618377bb1c39ab0298\":{\"visualContainers\":{\"a64cf51b01477035a27a\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"slicer\",\"objects\":{\"merge\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]}},\"orderBy\":[{\"Direction\":2,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}}}],\"activeProjections\":{\"Values\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}}]}}},\"3820d007922080029d68\":{\"filters\":{\"byExpr\":[{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}},\"howCreated\":0},{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Country\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"slicer\",\"objects\":{\"merge\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]}},\"activeProjections\":{\"Values\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Country\"}}]},\"expansionStates\":[{\"roles\":[\"Values\"],\"levels\":[{\"queryRefs\":[\"Countries.Continent\"],\"isCollapsed\":true,\"identityKeys\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}}],\"isPinned\":true},{\"queryRefs\":[\"Countries.Country\"],\"isCollapsed\":true,\"isPinned\":true}],\"root\":{\"identityValues\":null,\"children\":[{\"identityValues\":[{\"Literal\":{\"Value\":\"'Europe'\"}}],\"isToggled\":true}]}}]}},\"c12ef148d1d090e14e64\":{\"filters\":{\"byExpr\":[{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Page 1 - Metrics Slicer\"}},\"Property\":\"Metric\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"advancedSlicerVisual\",\"objects\":{\"merge\":{\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"Page 1 - Metrics Slicer\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"Metric\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Production'\"}}]]}}}]}}}}]}}}},\"c77b351b00d8619b8047\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 1 - 002 - Overview Trend Chart\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"ad44f4fcb304d5a9e0c0\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 1 - 003 - Continental Share\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"728d071ce7580700c712\":{\"filters\":{\"byExpr\":[{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Country\"}},\"howCreated\":0},{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 1 - 004 - Map Value\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"shapeMap\",\"objects\":{}}},\"7fd3a059058d710d17ad\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 1 - 001 - KPI Row\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"e1dda2e941368874e57e\":{\"singleVisual\":{\"visualType\":\"image\",\"objects\":{}}},\"bedbc8653d2f62109c37\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 1 - Tutorial Guide\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"3751e68f054826f759df\":{\"singleVisual\":{\"visualType\":\"image\",\"objects\":{}}}}}},\"objects\":{\"merge\":{\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}},\"options\":{\"targetVisualNames\":[],\"suppressData\":true}},{\"displayName\":\"Close 1\",\"name\":\"94f147abdc784aa3052d\",\"explorationState\":{\"version\":\"1.3\",\"activeSection\":\"76618377bb1c39ab0298\",\"sections\":{\"76618377bb1c39ab0298\":{\"visualContainers\":{\"a64cf51b01477035a27a\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"slicer\",\"objects\":{\"merge\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]}},\"orderBy\":[{\"Direction\":2,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}}}],\"activeProjections\":{\"Values\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}}]}}},\"3820d007922080029d68\":{\"filters\":{\"byExpr\":[{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}},\"howCreated\":0},{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Country\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"slicer\",\"objects\":{\"merge\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]}},\"activeProjections\":{\"Values\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Country\"}}]},\"expansionStates\":[{\"roles\":[\"Values\"],\"levels\":[{\"queryRefs\":[\"Countries.Continent\"],\"isCollapsed\":true,\"identityKeys\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}}],\"isPinned\":true},{\"queryRefs\":[\"Countries.Country\"],\"isCollapsed\":true,\"isPinned\":true}],\"root\":{\"identityValues\":null,\"children\":[{\"identityValues\":[{\"Literal\":{\"Value\":\"'Europe'\"}}],\"isToggled\":true}]}}]}},\"c12ef148d1d090e14e64\":{\"filters\":{\"byExpr\":[{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Page 1 - Metrics Slicer\"}},\"Property\":\"Metric\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"advancedSlicerVisual\",\"objects\":{\"merge\":{\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"Page 1 - Metrics Slicer\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"Metric\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Production'\"}}]]}}}]}}}}]}}}},\"c77b351b00d8619b8047\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 1 - 002 - Overview Trend Chart\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"ad44f4fcb304d5a9e0c0\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 1 - 003 - Continental Share\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"728d071ce7580700c712\":{\"filters\":{\"byExpr\":[{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Country\"}},\"howCreated\":0},{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 1 - 004 - Map Value\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"shapeMap\",\"objects\":{}}},\"7fd3a059058d710d17ad\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 1 - 001 - KPI Row\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"e1dda2e941368874e57e\":{\"singleVisual\":{\"visualType\":\"image\",\"objects\":{}}},\"bedbc8653d2f62109c37\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 1 - Tutorial Guide\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{},\"display\":{\"mode\":\"hidden\"}}},\"3751e68f054826f759df\":{\"singleVisual\":{\"visualType\":\"image\",\"objects\":{},\"display\":{\"mode\":\"hidden\"}}}}}},\"objects\":{\"merge\":{\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}},\"options\":{\"targetVisualNames\":[],\"suppressData\":true}},{\"displayName\":\"Tutorial 2\",\"name\":\"de6bca1570423401a893\",\"explorationState\":{\"version\":\"1.3\",\"activeSection\":\"1a0f03b7c1071466b045\",\"sections\":{\"1a0f03b7c1071466b045\":{\"visualContainers\":{\"0e3d3cb8a1ada546bd06\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"slicer\",\"objects\":{\"merge\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]}},\"orderBy\":[{\"Direction\":2,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}}}],\"activeProjections\":{\"Values\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}}]}}},\"b29af90e654e2030379d\":{\"filters\":{\"byExpr\":[{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}},\"howCreated\":0},{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Country\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"slicer\",\"objects\":{\"merge\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}},\"isInvertedSelectionMode\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]}},\"activeProjections\":{\"Values\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}}]}}},\"3c678ce8c0510b0e087c\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 2 - 000 - KPI Row\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"942b8960d5a064ccda01\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 2 - 001 - Production Waffle\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"cd0a61cc614b00d725ed\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 2 - 002 - Volume Efficiency\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"36dc7ae6825d46340b02\":{\"filters\":{\"byExpr\":[{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Page 2 - Production Slicer\"}},\"Property\":\"Metric\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"advancedSlicerVisual\",\"objects\":{\"merge\":{\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"Page 2 - Production Slicer\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"Metric\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Production'\"}}]]}}}]}}}}]}}}},\"1714e22c32bc05cec256\":{\"filters\":{\"byExpr\":[{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Page 2 - View Mode Slicer\"}},\"Property\":\"Icon\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"advancedSlicerVisual\",\"objects\":{\"merge\":{\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"Page 2 - View Mode Slicer\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"Icon\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'⊞'\"}}]]}}}]}}}}]}}}},\"e6727a4618d12d20dd73\":{\"singleVisual\":{\"visualType\":\"image\",\"objects\":{}}},\"05eede21ebca0a79fbee\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 2 - Tutorial Guide\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"63fad8245e72da1ccd63\":{\"singleVisual\":{\"visualType\":\"image\",\"objects\":{}}}}}},\"objects\":{\"merge\":{\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}},\"options\":{\"targetVisualNames\":[\"e6727a4618d12d20dd73\"],\"suppressData\":true}},{\"displayName\":\"Close 2\",\"name\":\"f8838f6b069ba469a07e\",\"explorationState\":{\"version\":\"1.3\",\"activeSection\":\"1a0f03b7c1071466b045\",\"sections\":{\"1a0f03b7c1071466b045\":{\"visualContainers\":{\"0e3d3cb8a1ada546bd06\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"slicer\",\"objects\":{\"merge\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]}},\"orderBy\":[{\"Direction\":2,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}}}],\"activeProjections\":{\"Values\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}}]}}},\"b29af90e654e2030379d\":{\"filters\":{\"byExpr\":[{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}},\"howCreated\":0},{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Country\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"slicer\",\"objects\":{\"merge\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}},\"isInvertedSelectionMode\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]}},\"activeProjections\":{\"Values\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}}]}}},\"3c678ce8c0510b0e087c\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 2 - 000 - KPI Row\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"942b8960d5a064ccda01\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 2 - 001 - Production Waffle\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"cd0a61cc614b00d725ed\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 2 - 002 - Volume Efficiency\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"36dc7ae6825d46340b02\":{\"filters\":{\"byExpr\":[{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Page 2 - Production Slicer\"}},\"Property\":\"Metric\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"advancedSlicerVisual\",\"objects\":{\"merge\":{\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"Page 2 - Production Slicer\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"Metric\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Production'\"}}]]}}}]}}}}]}}}},\"1714e22c32bc05cec256\":{\"filters\":{\"byExpr\":[{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Page 2 - View Mode Slicer\"}},\"Property\":\"Icon\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"advancedSlicerVisual\",\"objects\":{\"merge\":{\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"Page 2 - View Mode Slicer\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"Icon\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'⊞'\"}}]]}}}]}}}}]}}}},\"e6727a4618d12d20dd73\":{\"singleVisual\":{\"visualType\":\"image\",\"objects\":{},\"display\":{\"mode\":\"hidden\"}}},\"05eede21ebca0a79fbee\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 2 - Tutorial Guide\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{},\"display\":{\"mode\":\"hidden\"}}},\"63fad8245e72da1ccd63\":{\"singleVisual\":{\"visualType\":\"image\",\"objects\":{}}}}}},\"objects\":{\"merge\":{\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}},\"options\":{\"targetVisualNames\":[],\"suppressData\":true}},{\"displayName\":\"Tutorial 3\",\"name\":\"99d3f860a52c23c3cc76\",\"explorationState\":{\"version\":\"1.3\",\"activeSection\":\"e49e0630a14b529ca493\",\"sections\":{\"e49e0630a14b529ca493\":{\"visualContainers\":{\"c5f880e91203a62360d0\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"slicer\",\"objects\":{\"merge\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]}},\"orderBy\":[{\"Direction\":2,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}}}],\"activeProjections\":{\"Values\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}}]}}},\"5e97a5691a38c58085d3\":{\"filters\":{\"byExpr\":[{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}},\"howCreated\":0},{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Country\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"slicer\",\"objects\":{\"merge\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]}},\"activeProjections\":{\"Values\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}}]},\"expansionStates\":[{\"roles\":[\"Values\"],\"levels\":[{\"queryRefs\":[\"Countries.Continent\"],\"isCollapsed\":true,\"identityKeys\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}}],\"isPinned\":true},{\"queryRefs\":[\"Countries.Country\"],\"isCollapsed\":true,\"isPinned\":true}],\"root\":{\"identityValues\":null}}]}},\"be0942b011a1eed0b403\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 3 - 005 - KPI Trade Tower\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"b26e68d9db897e470156\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 3 - 003 - Map Header Combo\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"bdd5dfbb18c06b372515\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 3 - 002 - Trade Bar Chart\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"7322f1fb74520d86bb46\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 3 - 001 - Trade Insight\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"77bd8edad1a61a900e63\":{\"filters\":{\"byExpr\":[{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Page 3 - Trade Flow Slicer\"}},\"Property\":\"Trade Flow\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"advancedSlicerVisual\",\"objects\":{\"merge\":{\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"Page 3 - Trade Flow Slicer\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"Trade Flow\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Import'\"}}]]}}}]}}}}]}}}},\"72074ac44ac51211d5ab\":{\"filters\":{\"byExpr\":[{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Country\"}},\"howCreated\":0},{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 3 - 004 - Map Value\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"shapeMap\",\"objects\":{}}},\"76ad633d4e4159055e91\":{\"singleVisual\":{\"visualType\":\"image\",\"objects\":{}}},\"be67caa8435f8b5b5ebc\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 3 - Tutorial Guide\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"fc0942c4e2bb0bc8c0a3\":{\"singleVisual\":{\"visualType\":\"image\",\"objects\":{}}}}}},\"objects\":{\"merge\":{\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}},\"options\":{\"targetVisualNames\":[\"fc0942c4e2bb0bc8c0a3\"],\"suppressData\":true}},{\"displayName\":\"Close 3\",\"name\":\"51984ad0ba56a04717c4\",\"explorationState\":{\"version\":\"1.3\",\"activeSection\":\"e49e0630a14b529ca493\",\"sections\":{\"e49e0630a14b529ca493\":{\"visualContainers\":{\"c5f880e91203a62360d0\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"slicer\",\"objects\":{\"merge\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]}},\"orderBy\":[{\"Direction\":2,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}}}],\"activeProjections\":{\"Values\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}}]}}},\"5e97a5691a38c58085d3\":{\"filters\":{\"byExpr\":[{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}},\"howCreated\":0},{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Country\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"slicer\",\"objects\":{\"merge\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]}},\"activeProjections\":{\"Values\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}}]},\"expansionStates\":[{\"roles\":[\"Values\"],\"levels\":[{\"queryRefs\":[\"Countries.Continent\"],\"isCollapsed\":true,\"identityKeys\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}}],\"isPinned\":true},{\"queryRefs\":[\"Countries.Country\"],\"isCollapsed\":true,\"isPinned\":true}],\"root\":{\"identityValues\":null}}]}},\"be0942b011a1eed0b403\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 3 - 005 - KPI Trade Tower\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"b26e68d9db897e470156\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 3 - 003 - Map Header Combo\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"bdd5dfbb18c06b372515\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 3 - 002 - Trade Bar Chart\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"7322f1fb74520d86bb46\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 3 - 001 - Trade Insight\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"77bd8edad1a61a900e63\":{\"filters\":{\"byExpr\":[{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Page 3 - Trade Flow Slicer\"}},\"Property\":\"Trade Flow\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"advancedSlicerVisual\",\"objects\":{\"merge\":{\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"Page 3 - Trade Flow Slicer\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"Trade Flow\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Import'\"}}]]}}}]}}}}]}}}},\"72074ac44ac51211d5ab\":{\"filters\":{\"byExpr\":[{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Country\"}},\"howCreated\":0},{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 3 - 004 - Map Value\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"shapeMap\",\"objects\":{}}},\"76ad633d4e4159055e91\":{\"singleVisual\":{\"visualType\":\"image\",\"objects\":{},\"display\":{\"mode\":\"hidden\"}}},\"be67caa8435f8b5b5ebc\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 3 - Tutorial Guide\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{},\"display\":{\"mode\":\"hidden\"}}},\"fc0942c4e2bb0bc8c0a3\":{\"singleVisual\":{\"visualType\":\"image\",\"objects\":{}}}}}},\"objects\":{\"merge\":{\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}},\"options\":{\"targetVisualNames\":[\"fc0942c4e2bb0bc8c0a3\"],\"suppressData\":true}},{\"displayName\":\"Tutorial 4\",\"name\":\"ccc6aef1d95dc838c9c0\",\"explorationState\":{\"version\":\"1.3\",\"activeSection\":\"46595e30d30e310e312e\",\"sections\":{\"46595e30d30e310e312e\":{\"visualContainers\":{\"ce8850a3d67a986e255c\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"slicer\",\"objects\":{\"merge\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]}},\"activeProjections\":{\"Values\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}}]}}},\"bf2bbe20a9c995d7c114\":{\"filters\":{\"byExpr\":[{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}},\"howCreated\":0},{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Country\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"slicer\",\"objects\":{\"merge\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]}},\"activeProjections\":{\"Values\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}}]}}},\"b17b746b7d93905beb07\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 4 - 001 - Tabular View\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"a1fbde85059b2d4963d7\":{\"singleVisual\":{\"visualType\":\"image\",\"objects\":{}}},\"c9807ffc2dd68776a16f\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 4 - Tutorial Guide\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"4ce9ebd13e748283f99b\":{\"singleVisual\":{\"visualType\":\"image\",\"objects\":{}}}}}},\"objects\":{\"merge\":{\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}},\"options\":{\"targetVisualNames\":[\"4ce9ebd13e748283f99b\"],\"suppressData\":true}},{\"displayName\":\"Close 4\",\"name\":\"ad8503ebb4325694467c\",\"explorationState\":{\"version\":\"1.3\",\"activeSection\":\"46595e30d30e310e312e\",\"sections\":{\"46595e30d30e310e312e\":{\"visualContainers\":{\"ce8850a3d67a986e255c\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"slicer\",\"objects\":{\"merge\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]}},\"activeProjections\":{\"Values\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Year\"}},\"Property\":\"Year\"}}]}}},\"bf2bbe20a9c995d7c114\":{\"filters\":{\"byExpr\":[{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}},\"howCreated\":0},{\"type\":\"Categorical\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Country\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"slicer\",\"objects\":{\"merge\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]}},\"activeProjections\":{\"Values\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}}]}}},\"b17b746b7d93905beb07\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 4 - 001 - Tabular View\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{}}},\"a1fbde85059b2d4963d7\":{\"singleVisual\":{\"visualType\":\"image\",\"objects\":{},\"display\":{\"mode\":\"hidden\"}}},\"c9807ffc2dd68776a16f\":{\"filters\":{\"byExpr\":[{\"type\":\"Advanced\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 4 - Tutorial Guide\"}},\"howCreated\":0}]},\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"objects\":{},\"display\":{\"mode\":\"hidden\"}}},\"4ce9ebd13e748283f99b\":{\"singleVisual\":{\"visualType\":\"image\",\"objects\":{}}}}}},\"objects\":{\"merge\":{\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}},\"options\":{\"targetVisualNames\":[],\"suppressData\":true}}],\"defaultDrillFilterOtherVisuals\":true,\"linguisticSchemaSyncVersion\":2,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"useEnhancedTooltips\":true,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true,\"filterPaneHiddenInEditMode\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}],\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}",
+  "filters": "[{\"name\":\"36fd8bea27fae46cfa93\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Countries\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Not\":{\"Expression\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Continent\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Antarctica'\"}}]]}}}}}]},\"type\":\"Categorical\",\"howCreated\":1,\"objects\":{\"general\":[{\"properties\":{\"isInvertedSelectionMode\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]}}]",
+  "layoutOptimization": 0,
+  "publicCustomVisuals": [
+    "htmlContent443BE3AD55E043BF878BED274D3A6855",
+    "htmlContent443BE3AD55E043BF878BED274D3A6865"
+  ],
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY26SU02",
+            "path": "BaseThemes/CY26SU02.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    },
+    {
+      "resourcePackage": {
+        "items": [
+          {
+            "name": "Page_1_v2___Sidebar_Suggestion8981481583374826.png",
+            "path": "Page_1_v2___Sidebar_Suggestion8981481583374826.png",
+            "type": 100
+          },
+          {
+            "name": "Page_2___Who_Produces8162400129884718.png",
+            "path": "Page_2___Who_Produces8162400129884718.png",
+            "type": 100
+          },
+          {
+            "name": "Page_3___Who_Trades04287433794245088.png",
+            "path": "Page_3___Who_Trades04287433794245088.png",
+            "type": 100
+          },
+          {
+            "name": "Page_4___Tabular_View07597426086654635.png",
+            "path": "Page_4___Tabular_View07597426086654635.png",
+            "type": 100
+          },
+          {
+            "name": "Peach.Themee8249776197099797.json",
+            "path": "Peach.Themee8249776197099797.json",
+            "type": 100
+          },
+          {
+            "name": "world-countries6605264845516694.json",
+            "path": "world-countries6605264845516694.json",
+            "type": 100
+          },
+          {
+            "name": "world-countries9766024490075106.json",
+            "path": "world-countries9766024490075106.json",
+            "type": 100
+          }
+        ],
+        "name": "RegisteredResources",
+        "type": 1
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{\"objects\":{\"background\":[{\"properties\":{\"image\":{\"image\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'Page 2 · Who Produces.png'\"}}},\"url\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Page_2___Who_Produces8162400129884718.png\"}}},\"scaling\":{\"expr\":{\"Literal\":{\"Value\":\"'Fit'\"}}}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}}}}]},\"visibility\":1}",
+      "displayName": "Production",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "1a0f03b7c1071466b045",
+      "ordinal": 2,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"05eede21ebca0a79fbee\",\"layouts\":[{\"id\":0,\"position\":{\"x\":241,\"y\":122,\"z\":8000,\"width\":1010,\"height\":598,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"projections\":{\"content\":[{\"queryRef\":\"_Measures.Page 2 - Tutorial Guide\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"_\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Page 2 - Tutorial Guide\"},\"Name\":\"_Measures.Page 2 - Tutorial Guide\",\"NativeReferenceName\":\"Page 2 - Tutorial Guide\"}]},\"display\":{\"mode\":\"hidden\"},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualTooltip\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 598.00,
+          "width": 1010.00,
+          "x": 241.00,
+          "y": 122.00,
+          "z": 8000.00
+        },
+        {
+          "config": "{\"name\":\"0e3d3cb8a1ada546bd06\",\"layouts\":[{\"id\":0,\"position\":{\"x\":952,\"y\":53,\"z\":0,\"width\":113,\"height\":43,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Year.Year\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"y\",\"Entity\":\"Year\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"y\"}},\"Property\":\"Year\"},\"Name\":\"Year.Year\",\"NativeReferenceName\":\"Year\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"y\"}},\"Property\":\"Year\"}}}]},\"syncGroup\":{\"groupName\":\"Year\",\"fieldChanges\":true,\"filterChanges\":true},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"y\",\"Entity\":\"Year\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"y\"}},\"Property\":\"Year\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"2024L\"}}]]}}}]}}}}]},\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 43.00,
+          "width": 113.00,
+          "x": 952.00,
+          "y": 53.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"1714e22c32bc05cec256\",\"layouts\":[{\"id\":0,\"position\":{\"x\":501.2307692307693,\"y\":393.2307692307693,\"z\":6000,\"width\":66.46153846153847,\"height\":35.07692307692308,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"advancedSlicerVisual\",\"projections\":{\"Values\":[{\"queryRef\":\"Page 2 - View Mode Slicer.Icon\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"Page 2 - View Mode Slicer\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"Icon\"},\"Name\":\"Page 2 - View Mode Slicer.Icon\",\"NativeReferenceName\":\"Icon\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"Page 2 - View Mode Slicer\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"Icon\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'⊞'\"}}]]}}}]}}}}]}}}",
+          "filters": "[]",
+          "height": 35.08,
+          "width": 66.46,
+          "x": 501.23,
+          "y": 393.23,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"36dc7ae6825d46340b02\",\"layouts\":[{\"id\":0,\"position\":{\"x\":571.4695491440583,\"y\":393.3077200764486,\"z\":5000,\"width\":219.58620689655172,\"height\":35.310344827586206,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"advancedSlicerVisual\",\"projections\":{\"Values\":[{\"queryRef\":\"Page 2 - Production Slicer.Metric\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"Page 2 - Production Slicer\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"Metric\"},\"Name\":\"Page 2 - Production Slicer.Metric\",\"NativeReferenceName\":\"Metric\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"Page 2 - Production Slicer\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"Metric\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Production'\"}}]]}}}]}}}}]}}}",
+          "filters": "[]",
+          "height": 35.31,
+          "width": 219.59,
+          "x": 571.47,
+          "y": 393.31,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"3c678ce8c0510b0e087c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":272,\"y\":135,\"z\":2000,\"width\":978,\"height\":198,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"projections\":{\"content\":[{\"queryRef\":\"_Measures.Page 2 - 000 - KPI Row HTML\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"_\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Page 2 - 000 - KPI Row\"},\"Name\":\"_Measures.Page 2 - 000 - KPI Row HTML\",\"NativeReferenceName\":\"Page 2 - 000 - KPI Row\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"visualTooltip\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 198.00,
+          "width": 978.00,
+          "x": 272.00,
+          "y": 135.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"63fad8245e72da1ccd63\",\"layouts\":[{\"id\":0,\"position\":{\"x\":11.076923076923078,\"y\":497.53846153846155,\"z\":7000,\"width\":217.84615384615387,\"height\":183.6923076923077,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"image\":[{\"properties\":{\"sourceType\":{\"expr\":{\"Literal\":{\"Value\":\"'imageData'\"}}},\"sourceField\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 0 - 003.1 - How to Read Hover\"}}}},\"selector\":{\"id\":\"press\"}}]},\"vcObjects\":{\"stylePreset\":[{\"properties\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'How to Read'\"}}}}}],\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark'\"}}},\"bookmark\":{\"expr\":{\"Literal\":{\"Value\":\"'de6bca1570423401a893'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 183.69,
+          "width": 217.85,
+          "x": 11.08,
+          "y": 497.54,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"942b8960d5a064ccda01\",\"layouts\":[{\"id\":0,\"position\":{\"x\":272.3076923076923,\"y\":351.69230769230774,\"z\":3000,\"width\":577.8461538461539,\"height\":338.7692307692308,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"projections\":{\"content\":[{\"queryRef\":\"_Measures.Page 2 - 006 - Production Waffle HTML\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"_\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Page 2 - 001 - Production Waffle\"},\"Name\":\"_Measures.Page 2 - 006 - Production Waffle HTML\",\"NativeReferenceName\":\"Page 2 - 001 - Production Waffle\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"visualTooltip\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 338.77,
+          "width": 577.85,
+          "x": 272.31,
+          "y": 351.69,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"b29af90e654e2030379d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1087,\"y\":53,\"z\":1000,\"width\":163,\"height\":43,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Countries.Continent\",\"active\":true},{\"queryRef\":\"Countries.Country\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Countries\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Continent\"},\"Name\":\"Countries.Continent\",\"NativeReferenceName\":\"Continent\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Country\"},\"Name\":\"Countries.Country\",\"NativeReferenceName\":\"Country\"}]},\"syncGroup\":{\"groupName\":\"Continent\",\"fieldChanges\":true,\"filterChanges\":true},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{}}]},\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 43.00,
+          "width": 163.00,
+          "x": 1087.00,
+          "y": 53.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"cd0a61cc614b00d725ed\",\"layouts\":[{\"id\":0,\"position\":{\"x\":868.5714285714287,\"y\":351.42857142857144,\"z\":4000,\"width\":381.42857142857144,\"height\":337,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"projections\":{\"content\":[{\"queryRef\":\"_Measures.Page 2 - 007 - Volume Efficiency HTML\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"_\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Page 2 - 002 - Volume Efficiency\"},\"Name\":\"_Measures.Page 2 - 007 - Volume Efficiency HTML\",\"NativeReferenceName\":\"Page 2 - 002 - Volume Efficiency\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"visualTooltip\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 337.00,
+          "width": 381.43,
+          "x": 868.57,
+          "y": 351.43,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"e6727a4618d12d20dd73\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1172.2222222222222,\"y\":186.66666666666666,\"z\":9000,\"width\":21.11111111111111,\"height\":21.11111111111111,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"image\",\"display\":{\"mode\":\"hidden\"},\"drillFilterOtherVisuals\":true,\"objects\":{\"image\":[{\"properties\":{\"sourceType\":{\"expr\":{\"Literal\":{\"Value\":\"'imageData'\"}}},\"sourceField\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 0 - 004.1 - Close Icon Hover SVG\"}}}},\"selector\":{\"id\":\"press\"}}]},\"vcObjects\":{\"stylePreset\":[{\"properties\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'Close Icon'\"}}}}}],\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark'\"}}},\"bookmark\":{\"expr\":{\"Literal\":{\"Value\":\"'f8838f6b069ba469a07e'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 21.11,
+          "width": 21.11,
+          "x": 1172.22,
+          "y": 186.67,
+          "z": 9000.00
+        },
+        {
+          "config": "{\"name\":\"f4a44df326584312bc1a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":11,\"y\":129,\"z\":10000,\"width\":217,\"height\":213,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"pageNavigator\",\"drillFilterOtherVisuals\":true,\"objects\":{\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"shape\":[{\"properties\":{\"roundEdge\":{\"expr\":{\"Literal\":{\"Value\":\"10L\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 213.00,
+          "width": 217.00,
+          "x": 11.00,
+          "y": 129.00,
+          "z": 10000.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{\"objects\":{\"background\":[{\"properties\":{\"image\":{\"image\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'Page 4 · Tabular View.png'\"}}},\"url\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Page_4___Tabular_View07597426086654635.png\"}}},\"scaling\":{\"expr\":{\"Literal\":{\"Value\":\"'Fit'\"}}}}}}}]},\"visibility\":1}",
+      "displayName": "Tabular View",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "46595e30d30e310e312e",
+      "ordinal": 4,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"4ce9ebd13e748283f99b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":11.076923076923078,\"y\":497.53846153846155,\"z\":3000,\"width\":217.84615384615387,\"height\":183.6923076923077,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"image\":[{\"properties\":{\"sourceType\":{\"expr\":{\"Literal\":{\"Value\":\"'imageData'\"}}},\"sourceField\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 0 - 003.1 - How to Read Hover\"}}}},\"selector\":{\"id\":\"press\"}}]},\"vcObjects\":{\"stylePreset\":[{\"properties\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'How to Read'\"}}}}}],\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark'\"}}},\"bookmark\":{\"expr\":{\"Literal\":{\"Value\":\"'ccc6aef1d95dc838c9c0'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 183.69,
+          "width": 217.85,
+          "x": 11.08,
+          "y": 497.54,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"560d8d64a3d01d55e6d5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10.909090909090908,\"y\":129.0909090909091,\"z\":6000,\"width\":217.27272727272725,\"height\":212.72727272727272,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"pageNavigator\",\"drillFilterOtherVisuals\":true,\"objects\":{\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"shape\":[{\"properties\":{\"roundEdge\":{\"expr\":{\"Literal\":{\"Value\":\"10L\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 212.73,
+          "width": 217.27,
+          "x": 10.91,
+          "y": 129.09,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"a1fbde85059b2d4963d7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":500,\"y\":193.33333333333331,\"z\":5000,\"width\":21.11111111111111,\"height\":21.11111111111111,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"image\",\"display\":{\"mode\":\"hidden\"},\"drillFilterOtherVisuals\":true,\"objects\":{\"image\":[{\"properties\":{\"sourceType\":{\"expr\":{\"Literal\":{\"Value\":\"'imageData'\"}}},\"sourceField\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 0 - 004.1 - Close Icon Hover SVG\"}}}},\"selector\":{\"id\":\"press\"}}]},\"vcObjects\":{\"stylePreset\":[{\"properties\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'Close Icon'\"}}}}}],\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark'\"}}},\"bookmark\":{\"expr\":{\"Literal\":{\"Value\":\"'ad8503ebb4325694467c'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 21.11,
+          "width": 21.11,
+          "x": 500.00,
+          "y": 193.33,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"b17b746b7d93905beb07\",\"layouts\":[{\"id\":0,\"position\":{\"x\":271.1111111111111,\"y\":140,\"z\":2000,\"width\":978.8888888888889,\"height\":550,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"projections\":{\"content\":[{\"queryRef\":\"_Measures.Page 4 - 001 - Tabular View HTML\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"_\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Page 4 - 001 - Tabular View\"},\"Name\":\"_Measures.Page 4 - 001 - Tabular View HTML\",\"NativeReferenceName\":\"Page 4 - 001 - Tabular View HTML\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualTooltip\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 550.00,
+          "width": 978.89,
+          "x": 271.11,
+          "y": 140.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"bf2bbe20a9c995d7c114\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1087,\"y\":53,\"z\":1000,\"width\":163,\"height\":43,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Countries.Continent\",\"active\":true},{\"queryRef\":\"Countries.Country\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Countries\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Continent\"},\"Name\":\"Countries.Continent\",\"NativeReferenceName\":\"Continent\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Country\"},\"Name\":\"Countries.Country\",\"NativeReferenceName\":\"Country\"}]},\"syncGroup\":{\"groupName\":\"Continent\",\"fieldChanges\":true,\"filterChanges\":true},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{}}]},\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 43.00,
+          "width": 163.00,
+          "x": 1087.00,
+          "y": 53.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"c9807ffc2dd68776a16f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":271.1764705882353,\"y\":140,\"z\":4000,\"width\":978.8235294117648,\"height\":550,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"projections\":{\"content\":[{\"queryRef\":\"_Measures.Page 4 - Tutorial Guide\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"_\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Page 4 - Tutorial Guide\"},\"Name\":\"_Measures.Page 4 - Tutorial Guide\",\"NativeReferenceName\":\"Page 4 - Tutorial Guide\"}]},\"display\":{\"mode\":\"hidden\"},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualTooltip\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 550.00,
+          "width": 978.82,
+          "x": 271.18,
+          "y": 140.00,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"ce8850a3d67a986e255c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":952,\"y\":53,\"z\":0,\"width\":113,\"height\":43,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Year.Year\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"y\",\"Entity\":\"Year\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"y\"}},\"Property\":\"Year\"},\"Name\":\"Year.Year\",\"NativeReferenceName\":\"Year\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"y\"}},\"Property\":\"Year\"}}}]},\"syncGroup\":{\"groupName\":\"Year\",\"fieldChanges\":true,\"filterChanges\":true},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"y\",\"Entity\":\"Year\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"y\"}},\"Property\":\"Year\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"2024L\"}}]]}}}]}}}}]},\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 43.00,
+          "width": 113.00,
+          "x": 952.00,
+          "y": 53.00,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{\"relationships\":[{\"source\":\"c12ef148d1d090e14e64\",\"target\":\"7fd3a059058d710d17ad\",\"type\":1}],\"objects\":{\"background\":[{\"properties\":{\"image\":{\"image\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'Page 1 v2 · Sidebar Suggestion.png'\"}}},\"url\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Page_1_v2___Sidebar_Suggestion8981481583374826.png\"}}},\"scaling\":{\"expr\":{\"Literal\":{\"Value\":\"'Fit'\"}}}}}}}],\"outspace\":[{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}}}}]},\"visibility\":1}",
+      "displayName": "Overview",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "76618377bb1c39ab0298",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"3751e68f054826f759df\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1155,\"y\":186,\"z\":9000,\"width\":22,\"height\":21,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"image\",\"display\":{\"mode\":\"hidden\"},\"drillFilterOtherVisuals\":true,\"objects\":{\"image\":[{\"properties\":{\"sourceType\":{\"expr\":{\"Literal\":{\"Value\":\"'imageData'\"}}},\"sourceField\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 0 - 004.1 - Close Icon Hover SVG\"}}}},\"selector\":{\"id\":\"press\"}}]},\"vcObjects\":{\"stylePreset\":[{\"properties\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'Close Icon'\"}}}}}],\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark'\"}}},\"bookmark\":{\"expr\":{\"Literal\":{\"Value\":\"'94f147abdc784aa3052d'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 21.00,
+          "width": 22.00,
+          "x": 1155.00,
+          "y": 186.00,
+          "z": 9000.00
+        },
+        {
+          "config": "{\"name\":\"3820d007922080029d68\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1087,\"y\":53,\"z\":1000,\"width\":163,\"height\":43,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Countries.Continent\",\"active\":true},{\"queryRef\":\"Countries.Country\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Countries\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Continent\"},\"Name\":\"Countries.Continent\",\"NativeReferenceName\":\"Continent\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Country\"},\"Name\":\"Countries.Country\",\"NativeReferenceName\":\"Country\"}]},\"expansionStates\":[{\"roles\":[\"Values\"],\"levels\":[{\"queryRefs\":[\"Countries.Continent\"],\"isCollapsed\":true,\"identityKeys\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}}],\"isPinned\":true},{\"queryRefs\":[\"Countries.Country\"],\"isCollapsed\":true,\"isPinned\":true}],\"root\":{\"identityValues\":null}}],\"syncGroup\":{\"groupName\":\"Continent\",\"fieldChanges\":true,\"filterChanges\":true},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{}}]},\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 43.00,
+          "width": 163.00,
+          "x": 1087.00,
+          "y": 53.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"728d071ce7580700c712\",\"layouts\":[{\"id\":0,\"position\":{\"x\":883.3846153846155,\"y\":497.53846153846155,\"z\":5000,\"width\":359.0769230769231,\"height\":186.46153846153848,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"shapeMap\",\"projections\":{\"Category\":[{\"queryRef\":\"Countries.Country\"}],\"Value\":[{\"queryRef\":\"_Measures.Page 1 - Map Value\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Countries\",\"Type\":0},{\"Name\":\"_\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Country\"},\"Name\":\"Countries.Country\",\"NativeReferenceName\":\"Country\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Page 1 - 004 - Map Value\"},\"Name\":\"_Measures.Page 1 - Map Value\",\"NativeReferenceName\":\"Value\"}]},\"columnProperties\":{\"_Measures.Page 1 - Map Value\":{\"displayName\":\"Value\"}},\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"map\":{\"geoJson\":{\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'packaged'\"}}},\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'world-countries.json'\"}}},\"content\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"world-countries6605264845516694.json\"}}}}},\"projectionEnum\":{\"expr\":{\"Literal\":{\"Value\":\"'albersUsa'\"}}}}}],\"dataPoint\":[{\"properties\":{\"fillRule\":{\"linearGradient3\":{\"min\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#695C50'\"}}}},\"mid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#eda688'\"}}}},\"max\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'maxColor'\"}}}},\"nullColoringStrategy\":{\"strategy\":{\"expr\":{\"Literal\":{\"Value\":\"'asZero'\"}}}}}}}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#D5CEC7'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}},\"Right\":{\"Literal\":{\"Value\":\"'Americas'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#D5CEC7'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}},\"Right\":{\"Literal\":{\"Value\":\"'Africa'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#D5CEC7'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}},\"Right\":{\"Literal\":{\"Value\":\"'Oceania'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":4,\"Percent\":0}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}},\"Right\":{\"Literal\":{\"Value\":\"'Europe'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}},\"Right\":{\"Literal\":{\"Value\":\"'Asia'\"}}}}}]}}],\"zoom\":[{\"properties\":{\"autoZoom\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"selectionZoom\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"legend\":[{\"properties\":{\"labelColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"defaultColors\":[{\"properties\":{\"defaultShow\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"borderColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":6,\"Percent\":0.6}}}}},\"defaultColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#3D2F28'\"}}}}}}}]},\"vcObjects\":{\"visualTooltip\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"9D\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 186.46,
+          "width": 359.08,
+          "x": 883.38,
+          "y": 497.54,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"7fd3a059058d710d17ad\",\"layouts\":[{\"id\":0,\"position\":{\"x\":272.22222222222223,\"y\":141.11111111111111,\"z\":6000,\"width\":977.7777777777777,\"height\":210,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"projections\":{\"content\":[{\"queryRef\":\"_Measures.Page 1 - 000 - KPI Row HTML\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"_\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Page 1 - 001 - KPI Row\"},\"Name\":\"_Measures.Page 1 - 000 - KPI Row HTML\",\"NativeReferenceName\":\"Page 1 - 001 - KPI Row HTML\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"100D\"}}}}}],\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualTooltip\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 210.00,
+          "width": 977.78,
+          "x": 272.22,
+          "y": 141.11,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"a64cf51b01477035a27a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":952,\"y\":53,\"z\":0,\"width\":113,\"height\":43,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Year.Year\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"y\",\"Entity\":\"Year\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"y\"}},\"Property\":\"Year\"},\"Name\":\"Year.Year\",\"NativeReferenceName\":\"Year\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"y\"}},\"Property\":\"Year\"}}}]},\"syncGroup\":{\"groupName\":\"Year\",\"fieldChanges\":true,\"filterChanges\":true},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"y\",\"Entity\":\"Year\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"y\"}},\"Property\":\"Year\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"2024L\"}}]]}}}]}}}}]},\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 43.00,
+          "width": 113.00,
+          "x": 952.00,
+          "y": 53.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"ad44f4fcb304d5a9e0c0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":875,\"y\":373,\"z\":4000,\"width\":375,\"height\":296,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"projections\":{\"content\":[{\"queryRef\":\"_Measures.Page 1 - 006 - Continental Share HTML\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"_\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Page 1 - 003 - Continental Share\"},\"Name\":\"_Measures.Page 1 - 006 - Continental Share HTML\",\"NativeReferenceName\":\"Page 1 - 003 - Continental Share HTML\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualTooltip\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 296.00,
+          "width": 375.00,
+          "x": 875.00,
+          "y": 373.00,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"bedbc8653d2f62109c37\",\"layouts\":[{\"id\":0,\"position\":{\"x\":239.4088669950739,\"y\":121.47783251231527,\"z\":8000,\"width\":1011.7241379310345,\"height\":598.5221674876848,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"projections\":{\"content\":[{\"queryRef\":\"_Measures.Page 1 - Tutorial Guide\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"_\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Page 1 - Tutorial Guide\"},\"Name\":\"_Measures.Page 1 - Tutorial Guide\",\"NativeReferenceName\":\"Page 1 - Tutorial Guide\"}]},\"display\":{\"mode\":\"hidden\"},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualTooltip\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 598.52,
+          "width": 1011.72,
+          "x": 239.41,
+          "y": 121.48,
+          "z": 8000.00
+        },
+        {
+          "config": "{\"name\":\"c12ef148d1d090e14e64\",\"layouts\":[{\"id\":0,\"position\":{\"x\":515.0769230769231,\"y\":418.1538461538462,\"z\":3000,\"width\":319.3846153846154,\"height\":36.92307692307693,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"advancedSlicerVisual\",\"projections\":{\"Values\":[{\"queryRef\":\"Page 1 - Metrics Slicer.Metric\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"Page 1 - Metrics Slicer\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"Metric\"},\"Name\":\"Page 1 - Metrics Slicer.Metric\",\"NativeReferenceName\":\"Metric\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"Page 1 - Metrics Slicer\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"Metric\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Production'\"}}]]}}}]}}}}]},\"vcObjects\":{\"stylePreset\":[{\"properties\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"''\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 36.92,
+          "width": 319.38,
+          "x": 515.08,
+          "y": 418.15,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"c77b351b00d8619b8047\",\"layouts\":[{\"id\":0,\"position\":{\"x\":280,\"y\":381.1111111111111,\"z\":2000,\"width\":565.5555555555555,\"height\":300,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"projections\":{\"content\":[{\"queryRef\":\"_Measures.Page 1 - 005 - Overview Trend Chart HTML\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"_\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Page 1 - 002 - Overview Trend Chart\"},\"Name\":\"_Measures.Page 1 - 005 - Overview Trend Chart HTML\",\"NativeReferenceName\":\"Page 1 - 002 - Overview Trend Chart HTML\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualTooltip\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 300.00,
+          "width": 565.56,
+          "x": 280.00,
+          "y": 381.11,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"e1dda2e941368874e57e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":11.076923076923078,\"y\":497.53846153846155,\"z\":7000,\"width\":217.84615384615387,\"height\":183.6923076923077,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"image\":[{\"properties\":{\"sourceType\":{\"expr\":{\"Literal\":{\"Value\":\"'imageData'\"}}},\"sourceField\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 0 - 003.1 - How to Read Hover\"}}}},\"selector\":{\"id\":\"press\"}}]},\"vcObjects\":{\"stylePreset\":[{\"properties\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'How to Read'\"}}}}}],\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark'\"}}},\"bookmark\":{\"expr\":{\"Literal\":{\"Value\":\"'19648105078183a2008e'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 183.69,
+          "width": 217.85,
+          "x": 11.08,
+          "y": 497.54,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"e7a8513f5ac6a376db6e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10.909090909090908,\"y\":132.27272727272725,\"z\":10000,\"width\":217.27272727272725,\"height\":209.99999999999997,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"pageNavigator\",\"drillFilterOtherVisuals\":true,\"objects\":{\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"shape\":[{\"properties\":{\"roundEdge\":{\"expr\":{\"Literal\":{\"Value\":\"10L\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 210.00,
+          "width": 217.27,
+          "x": 10.91,
+          "y": 132.27,
+          "z": 10000.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{\"objects\":{\"background\":[{\"properties\":{\"image\":{\"image\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"''\"}}},\"url\":{\"expr\":{\"Literal\":{\"Value\":\"''\"}}}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#F5F5F4'\"}}}}}}}],\"outspace\":[{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}}}}]}}",
+      "displayName": "Welcome",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "bf329f520d1dc78892b7",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"1868afa7bbed88c2e406\",\"layouts\":[{\"id\":0,\"position\":{\"x\":205.33854156768948,\"y\":657.0079540307971,\"z\":3000,\"width\":153.75,\"height\":33.75,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"image\":[{\"properties\":{\"sourceType\":{\"expr\":{\"Literal\":{\"Value\":\"'imageData'\"}}},\"sourceField\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 0 - 006\"}}}},\"selector\":{\"id\":\"press\"}},{\"properties\":{\"sourceType\":{\"expr\":{\"Literal\":{\"Value\":\"'imageData'\"}}},\"sourceField\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 0 - 006\"}}}},\"selector\":{\"id\":\"default\"}},{\"properties\":{\"sourceType\":{\"expr\":{\"Literal\":{\"Value\":\"'imageData'\"}}},\"sourceField\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 0 - 006.1\"}}}},\"selector\":{\"id\":\"hover\"}}]},\"vcObjects\":{\"stylePreset\":[{\"properties\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"''\"}}}}}],\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'WebUrl'\"}}},\"bookmark\":{\"expr\":{\"Literal\":{\"Value\":\"'19648105078183a2008e'\"}}},\"webUrl\":{\"expr\":{\"Literal\":{\"Value\":\"'https://www.gusbavia.com/'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 33.75,
+          "width": 153.75,
+          "x": 205.34,
+          "y": 657.01,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"59ae52b8c24b94eb9684\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1046.6666666666667,\"y\":643.3333333333334,\"z\":1000,\"width\":202.22222222222223,\"height\":61.11111111111111,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"image\":[{\"properties\":{\"sourceType\":{\"expr\":{\"Literal\":{\"Value\":\"'imageData'\"}}},\"sourceField\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 0 - 002.1 - Explore Button Hover\"}}}},\"selector\":{\"id\":\"press\"}},{\"properties\":{\"sourceFile\":{\"image\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"''\"}}},\"url\":{\"expr\":{\"Literal\":{\"Value\":\"''\"}}}}},\"sourceType\":{\"expr\":{\"Literal\":{\"Value\":\"'imageData'\"}}},\"sourceField\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 0 - 002 - Explore Button\"}}}},\"selector\":{\"id\":\"default\"}}]},\"vcObjects\":{\"stylePreset\":[{\"properties\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'Explore Button'\"}}}}}],\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'PageNavigation'\"}}},\"navigationSection\":{\"expr\":{\"Literal\":{\"Value\":\"'76618377bb1c39ab0298'\"}}}}}],\"padding\":[{\"properties\":{\"left\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}},\"right\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 61.11,
+          "width": 202.22,
+          "x": 1046.67,
+          "y": 643.33,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"cbde72e3c0570a0c6dc5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":0,\"z\":0,\"width\":1280,\"height\":627.7777777777777,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"projections\":{\"content\":[{\"queryRef\":\"_Measures.Page 0 - 001 - Cover HTML\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"_\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Page 0 - 001 - Cover\"},\"Name\":\"_Measures.Page 0 - 001 - Cover HTML\",\"NativeReferenceName\":\"Page 0 - 001 - Cover HTML\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualTooltip\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 627.78,
+          "width": 1280.00,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"f77c35d4713f1a539f3b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":33.75520831353789,\"y\":656.8829540307971,\"z\":2000,\"width\":154,\"height\":34,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"image\":[{\"properties\":{\"sourceType\":{\"expr\":{\"Literal\":{\"Value\":\"'imageData'\"}}},\"sourceField\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 0 - 005\"}}}},\"selector\":{\"id\":\"press\"}},{\"properties\":{\"sourceType\":{\"expr\":{\"Literal\":{\"Value\":\"'imageData'\"}}},\"sourceField\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 0 - 005\"}}}},\"selector\":{\"id\":\"default\"}},{\"properties\":{\"sourceType\":{\"expr\":{\"Literal\":{\"Value\":\"'imageData'\"}}},\"sourceField\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 0 - 005.1\"}}}},\"selector\":{\"id\":\"hover\"}}]},\"vcObjects\":{\"stylePreset\":[{\"properties\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"''\"}}}}}],\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'WebUrl'\"}}},\"bookmark\":{\"expr\":{\"Literal\":{\"Value\":\"'19648105078183a2008e'\"}}},\"webUrl\":{\"expr\":{\"Literal\":{\"Value\":\"'https://www.linkedin.com/in/gusbavia/'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 34.00,
+          "width": 154.00,
+          "x": 33.76,
+          "y": 656.88,
+          "z": 2000.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{\"objects\":{\"background\":[{\"properties\":{\"image\":{\"image\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'Page 3 · Who Trades.png'\"}}},\"url\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Page_3___Who_Trades04287433794245088.png\"}}},\"scaling\":{\"expr\":{\"Literal\":{\"Value\":\"'Fit'\"}}}}}}}]},\"visibility\":1}",
+      "displayName": "Trade",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "e49e0630a14b529ca493",
+      "ordinal": 3,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"5e97a5691a38c58085d3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1087,\"y\":53,\"z\":1000,\"width\":163,\"height\":43,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Countries.Continent\",\"active\":true},{\"queryRef\":\"Countries.Country\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Countries\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Continent\"},\"Name\":\"Countries.Continent\",\"NativeReferenceName\":\"Continent\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Country\"},\"Name\":\"Countries.Country\",\"NativeReferenceName\":\"Country\"}]},\"expansionStates\":[{\"roles\":[\"Values\"],\"levels\":[{\"queryRefs\":[\"Countries.Continent\"],\"isCollapsed\":true,\"identityKeys\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Countries\"}},\"Property\":\"Continent\"}}],\"isPinned\":true},{\"queryRefs\":[\"Countries.Country\"],\"isCollapsed\":true,\"isPinned\":true}],\"root\":{\"identityValues\":null}}],\"syncGroup\":{\"groupName\":\"Continent\",\"fieldChanges\":true,\"filterChanges\":true},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"general\":[{\"properties\":{}}]},\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 43.00,
+          "width": 163.00,
+          "x": 1087.00,
+          "y": 53.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"72074ac44ac51211d5ab\",\"layouts\":[{\"id\":0,\"position\":{\"x\":591.6923076923077,\"y\":532.6153846153846,\"z\":7000,\"width\":190.15384615384616,\"height\":144,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"shapeMap\",\"projections\":{\"Category\":[{\"queryRef\":\"Countries.Country\"}],\"Value\":[{\"queryRef\":\"_Measures.Page 3 - Map Value\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Countries\",\"Type\":0},{\"Name\":\"_\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Country\"},\"Name\":\"Countries.Country\",\"NativeReferenceName\":\"Country\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Page 3 - 004 - Map Value\"},\"Name\":\"_Measures.Page 3 - Map Value\",\"NativeReferenceName\":\"Value\"}]},\"columnProperties\":{\"_Measures.Page 3 - Map Value\":{\"displayName\":\"Value\"}},\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"map\":{\"geoJson\":{\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'packaged'\"}}},\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'world-countries.json'\"}}},\"content\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"world-countries9766024490075106.json\"}}}}},\"projectionEnum\":{\"expr\":{\"Literal\":{\"Value\":\"'orthographic'\"}}}}}],\"dataPoint\":[{\"properties\":{\"fillRule\":{\"linearGradient3\":{\"min\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#e6e6e6'\"}}}},\"mid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#d48861'\"}}}},\"max\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'maxColor'\"}}}},\"nullColoringStrategy\":{\"strategy\":{\"expr\":{\"Literal\":{\"Value\":\"'asZero'\"}}}}}}}}],\"defaultColors\":[{\"properties\":{\"defaultColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"borderColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":6,\"Percent\":0.2}}}}},\"defaultShow\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"zoom\":[{\"properties\":{\"autoZoom\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"selectionZoom\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 144.00,
+          "width": 190.15,
+          "x": 591.69,
+          "y": 532.62,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"7322f1fb74520d86bb46\",\"layouts\":[{\"id\":0,\"position\":{\"x\":272.5,\"y\":140,\"z\":5000,\"width\":282.5,\"height\":550,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"projections\":{\"content\":[{\"queryRef\":\"_Measures.Page 3 - 001 - Trade Insight HTML\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"_\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Page 3 - 001 - Trade Insight\"},\"Name\":\"_Measures.Page 3 - 001 - Trade Insight HTML\",\"NativeReferenceName\":\"Page 3 - 001 - Trade Insight\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualTooltip\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 550.00,
+          "width": 282.50,
+          "x": 272.50,
+          "y": 140.00,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"76ad633d4e4159055e91\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1111.92118226601,\"y\":186.20689655172413,\"z\":10000,\"width\":21.2807881773399,\"height\":20.39408866995074,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"image\",\"display\":{\"mode\":\"hidden\"},\"drillFilterOtherVisuals\":true,\"objects\":{\"image\":[{\"properties\":{\"sourceType\":{\"expr\":{\"Literal\":{\"Value\":\"'imageData'\"}}},\"sourceField\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 0 - 004.1 - Close Icon Hover SVG\"}}}},\"selector\":{\"id\":\"press\"}}]},\"vcObjects\":{\"stylePreset\":[{\"properties\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'Close Icon'\"}}}}}],\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark'\"}}},\"bookmark\":{\"expr\":{\"Literal\":{\"Value\":\"'51984ad0ba56a04717c4'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 20.39,
+          "width": 21.28,
+          "x": 1111.92,
+          "y": 186.21,
+          "z": 10000.00
+        },
+        {
+          "config": "{\"name\":\"77bd8edad1a61a900e63\",\"layouts\":[{\"id\":0,\"position\":{\"x\":940.6153846153846,\"y\":176.30769230769232,\"z\":6000,\"width\":94.15384615384616,\"height\":33,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"advancedSlicerVisual\",\"projections\":{\"Values\":[{\"queryRef\":\"Page 3 - Trade Flow Slicer.Trade Flow\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"Page 3 - Trade Flow Slicer\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"Trade Flow\"},\"Name\":\"Page 3 - Trade Flow Slicer.Trade Flow\",\"NativeReferenceName\":\"Trade Flow\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"Page 3 - Trade Flow Slicer\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"Trade Flow\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Export'\"}}]]}}}]}}}}],\"selection\":[{\"properties\":{\"singleSelect\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 33.00,
+          "width": 94.15,
+          "x": 940.62,
+          "y": 176.31,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"b1b7ce7ac36078c26fb9\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10.909090909090908,\"y\":132,\"z\":11000,\"width\":217.27272727272725,\"height\":209.54545454545453,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"pageNavigator\",\"drillFilterOtherVisuals\":true,\"objects\":{\"text\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"shape\":[{\"properties\":{\"roundEdge\":{\"expr\":{\"Literal\":{\"Value\":\"10L\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 209.55,
+          "width": 217.27,
+          "x": 10.91,
+          "y": 132.00,
+          "z": 11000.00
+        },
+        {
+          "config": "{\"name\":\"b26e68d9db897e470156\",\"layouts\":[{\"id\":0,\"position\":{\"x\":571,\"y\":438,\"z\":3000,\"width\":469,\"height\":252,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"projections\":{\"content\":[{\"queryRef\":\"_Measures.Page 3 - 003 - Map Header HTML\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"_\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Page 3 - 003 - Map Header Combo\"},\"Name\":\"_Measures.Page 3 - 003 - Map Header HTML\",\"NativeReferenceName\":\"Page 3 - 003 - Map Header Combo\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualTooltip\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 252.00,
+          "width": 469.00,
+          "x": 571.00,
+          "y": 438.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"bdd5dfbb18c06b372515\",\"layouts\":[{\"id\":0,\"position\":{\"x\":571,\"y\":141,\"z\":4000,\"width\":469,\"height\":284,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"projections\":{\"content\":[{\"queryRef\":\"_Measures.Page 3 - 002.1 - Trade Bar Chart HTML\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"_\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Page 3 - 002 - Trade Bar Chart\"},\"Name\":\"_Measures.Page 3 - 002.1 - Trade Bar Chart HTML\",\"NativeReferenceName\":\"Page 3 - 002 - Trade Bar Chart\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualTooltip\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 284.00,
+          "width": 469.00,
+          "x": 571.00,
+          "y": 141.00,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"be0942b011a1eed0b403\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1053.5655362053162,\"y\":139.61503208065994,\"z\":2000,\"width\":197.10357470210818,\"height\":550.2474793767186,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"projections\":{\"content\":[{\"queryRef\":\"_Measures.Page 3 - 005 - KPI Trade Tower HTML\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"_\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Page 3 - 005 - KPI Trade Tower\"},\"Name\":\"_Measures.Page 3 - 005 - KPI Trade Tower HTML\",\"NativeReferenceName\":\"Page 3 - 005 - KPI Trade Tower\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualTooltip\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 550.25,
+          "width": 197.10,
+          "x": 1053.57,
+          "y": 139.62,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"be67caa8435f8b5b5ebc\",\"layouts\":[{\"id\":0,\"position\":{\"x\":240,\"y\":122,\"z\":9000,\"width\":1011,\"height\":598,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"htmlContent443BE3AD55E043BF878BED274D3A6855\",\"projections\":{\"content\":[{\"queryRef\":\"_Measures.Page 3 - Tutorial Guide\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"_\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"_\"}},\"Property\":\"Page 3 - Tutorial Guide\"},\"Name\":\"_Measures.Page 3 - Tutorial Guide\",\"NativeReferenceName\":\"Page 3 - Tutorial Guide\"}]},\"display\":{\"mode\":\"hidden\"},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"visualTooltip\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 598.00,
+          "width": 1011.00,
+          "x": 240.00,
+          "y": 122.00,
+          "z": 9000.00
+        },
+        {
+          "config": "{\"name\":\"c5f880e91203a62360d0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":952.5,\"y\":52.5,\"z\":0,\"width\":112.5,\"height\":42.5,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Year.Year\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"y\",\"Entity\":\"Year\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"y\"}},\"Property\":\"Year\"},\"Name\":\"Year.Year\",\"NativeReferenceName\":\"Year\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"y\"}},\"Property\":\"Year\"}}}]},\"syncGroup\":{\"groupName\":\"Year\",\"fieldChanges\":true,\"filterChanges\":true},\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"y\",\"Entity\":\"Year\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"y\"}},\"Property\":\"Year\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"2024L\"}}]]}}}]}}}}],\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}]},\"vcObjects\":{\"visualHeader\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 42.50,
+          "width": 112.50,
+          "x": 952.50,
+          "y": 52.50,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"fc0942c4e2bb0bc8c0a3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":11.076923076923078,\"y\":497.53846153846155,\"z\":8000,\"width\":217.84615384615387,\"height\":183.6923076923077,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"image\":[{\"properties\":{\"sourceType\":{\"expr\":{\"Literal\":{\"Value\":\"'imageData'\"}}},\"sourceField\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Measures\"}},\"Property\":\"Page 0 - 003.1 - How to Read Hover\"}}}},\"selector\":{\"id\":\"press\"}}]},\"vcObjects\":{\"stylePreset\":[{\"properties\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'How to Read'\"}}}}}],\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark'\"}}},\"bookmark\":{\"expr\":{\"Literal\":{\"Value\":\"'99d3f860a52c23c3cc76'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 183.69,
+          "width": 217.85,
+          "x": 11.08,
+          "y": 497.54,
+          "z": 8000.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ],
+  "theme": "Peach.Themee8249776197099797.json"
+}

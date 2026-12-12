@@ -1,0 +1,16 @@
+relationship AutoDetected_09e5383e-595d-4bdb-95e8-1821064b348a
+	fromColumn: 'Peach Production'.Year
+	toColumn: Year.Year
+
+relationship AutoDetected_a46586ff-ef1c-42c6-a146-883db2e65e33
+	fromColumn: 'Peach Trade'.Year
+	toColumn: Year.Year
+
+relationship 'Peach Production_Area Norm to Countries_FAO Name'
+	fromColumn: 'Peach Production'.'Area Norm'
+	toColumn: Countries.'Country Official'
+
+relationship 'Peach Trade_Area Normalized to Countries_FAO Name'
+	fromColumn: 'Peach Trade'.'Area Normalized'
+	toColumn: Countries.'Country Official'
+

@@ -1,0 +1,160 @@
+table 'Peach Production'
+	lineageTag: 03a52f84-9d80-43b6-9ae8-c5d24f966849
+
+	column 'Domain Code'
+		dataType: string
+		lineageTag: 4334e29f-5191-44af-b543-2039d03a915f
+		summarizeBy: none
+		sourceColumn: Domain Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Domain
+		dataType: string
+		lineageTag: a1ca82c6-9b2b-4ddd-baeb-cbeaf4c9e569
+		summarizeBy: none
+		sourceColumn: Domain
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Area Code (M49)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 25468a5c-baad-469a-96a0-36e9685abbbe
+		summarizeBy: sum
+		sourceColumn: Area Code (M49)
+
+		annotation SummarizationSetBy = Automatic
+
+	column Area
+		dataType: string
+		lineageTag: e0ba5b42-1fa8-4795-89ad-03839a9fa6f9
+		summarizeBy: none
+		sourceColumn: Area
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Element Code'
+		dataType: int64
+		formatString: 0
+		lineageTag: c2a80123-2f0f-4ab0-9e9c-a48a11cad3c9
+		summarizeBy: count
+		sourceColumn: Element Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Element
+		dataType: string
+		lineageTag: a0558182-dcec-4c79-b9c6-a5a15203df9b
+		summarizeBy: none
+		sourceColumn: Element
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Item Code (CPC)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 1b24d715-72fc-4c4f-86aa-74a42b85a2a4
+		summarizeBy: sum
+		sourceColumn: Item Code (CPC)
+
+		annotation SummarizationSetBy = Automatic
+
+	column Item
+		dataType: string
+		lineageTag: 39582b85-89f0-445b-99e8-87099afe3fde
+		summarizeBy: none
+		sourceColumn: Item
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Year Code'
+		dataType: int64
+		formatString: 0
+		lineageTag: fe5656dd-3468-4ca8-a2be-08fc30df535e
+		summarizeBy: count
+		sourceColumn: Year Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 9c6ca52e-08fc-4bd4-ad93-26d4dee762bd
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Unit
+		dataType: string
+		lineageTag: abf6666f-8029-40d8-86f9-38e3ececa4fd
+		summarizeBy: none
+		sourceColumn: Unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column Value
+		dataType: double
+		lineageTag: 646a5a3d-6803-4456-a6c7-3cc3abcadf14
+		summarizeBy: sum
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Flag
+		dataType: string
+		lineageTag: a66b117c-ba39-4433-baa5-3d28e527de90
+		summarizeBy: none
+		sourceColumn: Flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Flag Description'
+		dataType: string
+		lineageTag: d752529b-236d-450b-89c5-92d4aa9ff7c1
+		summarizeBy: none
+		sourceColumn: Flag Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column Note
+		dataType: string
+		lineageTag: 94d9b857-9057-4b36-b074-023221f42982
+		summarizeBy: none
+		sourceColumn: Note
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Area Normalized' = ```
+			
+			SWITCH('Peach Production'[Area],
+			    "China, mainland", "China",
+			    'Peach Production'[Area]
+			)
+			
+			```
+		isHidden
+		lineageTag: e4accb76-5023-482c-b8ec-bd07d4764b38
+
+	column 'Area Norm' = 'Peach Production'[Area]
+		isHidden
+		lineageTag: cfd87c64-d5c6-4074-ac0c-3a9ade278149
+
+	partition 'Peach Production' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\gusta\GHB Data Insight\GHB Data Insights - Documents\Data Warehouse\GHB Data Insight Dev Environment\Power BI Championship 2026\Final\FAOSTAT_data_en_3-9-2026.csv"),[Delimiter=",", Columns=15, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Domain Code", type text}, {"Domain", type text}, {"Area Code (M49)", Int64.Type}, {"Area", type text}, {"Element Code", Int64.Type}, {"Element", type text}, {"Item Code (CPC)", Int64.Type}, {"Item", type text}, {"Year Code", Int64.Type}, {"Year", Int64.Type}, {"Unit", type text}, {"Value", type number}, {"Flag", type text}, {"Flag Description", type text}, {"Note", type text}}),
+				    #"Filtered Rows" = Table.SelectRows(#"Changed Type", each [Area] <> "China, mainland" and [Area] <> "China, Taiwan Province of")
+				in
+				    #"Filtered Rows"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

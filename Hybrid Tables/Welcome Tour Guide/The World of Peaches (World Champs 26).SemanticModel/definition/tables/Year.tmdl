@@ -1,0 +1,28 @@
+table Year
+	lineageTag: 5dc844ec-99d8-45e0-ac02-550e5550d84b
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: a6668054-fa68-4e5d-b753-c6871f6bcac3
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Year = m
+		mode: import
+		source =
+				let
+				    StartYear = 2010,
+				    EndYear = 2024,
+				    Years = {StartYear..EndYear},
+				    DimDate = Table.FromList(Years, Splitter.SplitByNothing(), {"Year"}),
+				    ChangeType = Table.TransformColumnTypes(DimDate, {{"Year", Int64.Type}})
+				in
+				    ChangeType
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

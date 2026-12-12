@@ -1,0 +1,37 @@
+table 'Page 1 - Metrics Slicer'
+	lineageTag: f6decf65-2dc6-469a-bedd-ed2a243507f7
+
+	column Metric
+		lineageTag: 174a0677-f9f3-4e0d-8388-92443b4d4e44
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Metric]
+		sortByColumn: Sort
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sort
+		formatString: 0
+		lineageTag: b8327097-1de5-4eef-8218-7c27a24ad2c8
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Sort]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Page 1 - Metrics Slicer' = calculated
+		mode: import
+		source =
+				DATATABLE(
+				    "Metric", STRING,
+				    "Sort", INTEGER,
+				    {
+				        {"Production", 1},
+				        {"Export Value", 2},
+				        {"Import Value", 3},
+				        {"Trade Balance", 4}
+				    }
+				)
+
+	annotation PBI_Id = 12897cc6d16241849f7d82e134a1f876
+

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "The World of Peaches (World Champs 26)"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "bf3c1311-6201-ab99-4d61-e6c76cf2611b"
+  }
+}

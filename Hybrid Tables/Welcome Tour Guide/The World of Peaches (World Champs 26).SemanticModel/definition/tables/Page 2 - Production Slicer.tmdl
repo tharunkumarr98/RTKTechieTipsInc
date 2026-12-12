@@ -1,0 +1,38 @@
+table 'Page 2 - Production Slicer'
+	lineageTag: 141a61f2-d7fa-4184-b1aa-d356d284e725
+
+	column Metric
+		lineageTag: cad9c968-8155-43ed-b574-72878193cc5d
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Metric]
+		sortByColumn: Sort
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sort
+		formatString: 0
+		lineageTag: 6313d3ef-662e-4020-b775-32cb6b551527
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Sort]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Page 2 - Production Slicer' = calculated
+		mode: import
+		source = ```
+				
+				 DATATABLE(
+				     "Metric", STRING,
+				     "Sort", INTEGER,
+				     {
+				         { "Production", 1 },
+				         { "Harvested",   2 },
+				         { "Yield",            3 }
+				     }
+				 )
+				```
+
+	annotation PBI_Id = b049a625155548589e2f895f28acb05d
+
