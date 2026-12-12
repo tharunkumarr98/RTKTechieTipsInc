@@ -1,0 +1,782 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "d9dd8a9056b101bc6094",
+  "position": {
+    "x": 4.4792833146696527,
+    "y": 141.09742441209406,
+    "z": 0,
+    "height": 914.89361702127655,
+    "width": 1976.4837625979842,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "techietipsSmartTable899312B9207D465EAE4AAADFBEEC0F80_OrgStore",
+    "query": {
+      "queryState": {
+        "columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "hotel_booking"
+                    }
+                  },
+                  "Property": "name"
+                }
+              },
+              "queryRef": "hotel_booking.name",
+              "nativeQueryRef": "Customer",
+              "displayName": "Customer"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "hotel_booking"
+                        }
+                      },
+                      "Property": "arrival_date_day_of_month"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(hotel_booking.arrival_date_day_of_month)",
+              "nativeQueryRef": "Day of Month",
+              "displayName": "Day of Month"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "hotel_booking"
+                    }
+                  },
+                  "Property": "arrival_date_month"
+                }
+              },
+              "queryRef": "hotel_booking.arrival_date_month",
+              "nativeQueryRef": "Month",
+              "displayName": "Month"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "hotel_booking"
+                        }
+                      },
+                      "Property": "arrival_date_year"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(hotel_booking.arrival_date_year)",
+              "nativeQueryRef": "Year",
+              "displayName": "Year"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "hotel_booking"
+                    }
+                  },
+                  "Property": "customer_type"
+                }
+              },
+              "queryRef": "hotel_booking.customer_type",
+              "nativeQueryRef": "Market Segment",
+              "displayName": "Market Segment"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "hotel_booking"
+                    }
+                  },
+                  "Property": "distribution_channel"
+                }
+              },
+              "queryRef": "hotel_booking.distribution_channel",
+              "nativeQueryRef": "Channel",
+              "displayName": "Channel"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "hotel_booking"
+                    }
+                  },
+                  "Property": "hotel"
+                }
+              },
+              "queryRef": "hotel_booking.hotel",
+              "nativeQueryRef": "Property",
+              "displayName": "Property"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "hotel_booking"
+                    }
+                  },
+                  "Property": "reserved_room_type"
+                }
+              },
+              "queryRef": "hotel_booking.reserved_room_type",
+              "nativeQueryRef": "Room Type",
+              "displayName": "Room Type"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "hotel_booking"
+                        }
+                      },
+                      "Property": "lead_time"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(hotel_booking.lead_time)",
+              "nativeQueryRef": "Lead Time",
+              "displayName": "Lead Time"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "hotel_booking"
+                        }
+                      },
+                      "Property": "stays_in_week_nights"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(hotel_booking.stays_in_week_nights)",
+              "nativeQueryRef": "Room Nights",
+              "displayName": "Room Nights"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "hotel_booking"
+                        }
+                      },
+                      "Property": "adr"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(hotel_booking.adr)",
+              "nativeQueryRef": "ADR",
+              "displayName": "ADR"
+            }
+          ]
+        },
+        "headerTitles": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "hotel_booking"
+                    }
+                  },
+                  "Property": "Lead Time Column Name"
+                }
+              },
+              "queryRef": "hotel_booking.Lead Time Column Name",
+              "nativeQueryRef": "Lead Time Column Name"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "hotel_booking"
+                    }
+                  },
+                  "Property": "Room Nights Column Name"
+                }
+              },
+              "queryRef": "hotel_booking.Room Nights Column Name",
+              "nativeQueryRef": "Room Nights Column Name"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "hotel_booking"
+                    }
+                  },
+                  "Property": "ADR Column Name"
+                }
+              },
+              "queryRef": "hotel_booking.ADR Column Name",
+              "nativeQueryRef": "ADR Column Name"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "hotel_booking"
+                  }
+                },
+                "Property": "name"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "toolbar": [
+        {
+          "properties": {
+            "showBrand": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "showCount": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "20D"
+                }
+              }
+            },
+            "accent": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 9,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "syncFilters": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "20D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnGroups": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "20D"
+                }
+              }
+            },
+            "background": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 9,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "header": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnFormatting": [
+        {
+          "properties": {
+            "groupName": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Reservation'"
+                }
+              }
+            },
+            "groupColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0.6
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "hotel_booking.name"
+          }
+        },
+        {
+          "properties": {
+            "groupName": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Reservation'"
+                }
+              }
+            },
+            "groupColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0.6
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(hotel_booking.arrival_date_day_of_month)"
+          }
+        },
+        {
+          "properties": {
+            "groupName": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Reservation'"
+                }
+              }
+            },
+            "groupColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0.6
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "hotel_booking.arrival_date_month"
+          }
+        },
+        {
+          "properties": {
+            "groupName": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Reservation'"
+                }
+              }
+            },
+            "groupColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0.6
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(hotel_booking.arrival_date_year)"
+          }
+        },
+        {
+          "properties": {
+            "groupName": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Channel'"
+                }
+              }
+            },
+            "groupColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 4,
+                      "Percent": 0.6
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "hotel_booking.customer_type"
+          }
+        },
+        {
+          "properties": {
+            "groupName": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Channel'"
+                }
+              }
+            },
+            "groupColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 4,
+                      "Percent": 0.6
+                    }
+                  }
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "hotel_booking.distribution_channel"
+          }
+        },
+        {
+          "properties": {
+            "groupName": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Room Type'"
+                }
+              }
+            },
+            "groupColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 5,
+                      "Percent": 0.6
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "hotel_booking.hotel"
+          }
+        },
+        {
+          "properties": {
+            "groupName": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Room Type'"
+                }
+              }
+            },
+            "groupColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 5,
+                      "Percent": 0.6
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "hotel_booking.reserved_room_type"
+          }
+        },
+        {
+          "properties": {
+            "groupName": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Key Metrics'"
+                }
+              }
+            },
+            "groupColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 7,
+                      "Percent": 0.6
+                    }
+                  }
+                }
+              }
+            },
+            "titleSource": {
+              "expr": {
+                "Literal": {
+                  "Value": "'hotel_booking.Lead Time Column Name'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(hotel_booking.lead_time)"
+          }
+        },
+        {
+          "properties": {
+            "groupName": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Key Metrics'"
+                }
+              }
+            },
+            "groupColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 7,
+                      "Percent": 0.6
+                    }
+                  }
+                }
+              }
+            },
+            "titleSource": {
+              "expr": {
+                "Literal": {
+                  "Value": "'hotel_booking.Room Nights Column Name'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(hotel_booking.stays_in_week_nights)"
+          }
+        },
+        {
+          "properties": {
+            "groupName": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Key Metrics'"
+                }
+              }
+            },
+            "groupColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 7,
+                      "Percent": 0.6
+                    }
+                  }
+                }
+              }
+            },
+            "titleSource": {
+              "expr": {
+                "Literal": {
+                  "Value": "'hotel_booking.ADR Column Name'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(hotel_booking.adr)"
+          }
+        }
+      ],
+      "grid": [
+        {
+          "properties": {}
+        }
+      ],
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Reservation Lookup'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "20D"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'''Segoe UI Bold'', wf_segoe-ui_bold, helvetica, arial, sans-serif'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Column headers are dynamic in nature, change the month selection and observe the name change under Key Metrics column group'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualTooltip": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "BootstrappedDataLoad"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d11b504c-a5ae-b3e2-490d-cc53e9091765"
+  }
+}

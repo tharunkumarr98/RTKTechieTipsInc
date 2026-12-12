@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "e8e66c72c81021d18123",
+  "displayName": "Column Groups",
+  "displayOption": "ActualSize",
+  "height": 2000,
+  "width": 2000
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Smart Table v2"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2d7a8c86-2f89-a3dc-4b73-3ff017ed53be"
+  }
+}

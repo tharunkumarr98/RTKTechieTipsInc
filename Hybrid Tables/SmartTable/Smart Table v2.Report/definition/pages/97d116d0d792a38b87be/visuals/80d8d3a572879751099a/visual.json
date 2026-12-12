@@ -1,0 +1,97 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "80d8d3a572879751099a",
+  "position": {
+    "x": 9.6513396604143,
+    "y": 334.57977489436234,
+    "z": 3001,
+    "height": 1666.4646480315357,
+    "width": 1991.3930832654837,
+    "tabOrder": 3001
+  },
+  "visual": {
+    "visualType": "techietipsSmartTable899312B9207D465EAE4AAADFBEEC0F80_OrgStore",
+    "query": {
+      "queryState": {
+        "columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "hotel_booking"
+                    }
+                  },
+                  "Property": "name"
+                }
+              },
+              "queryRef": "hotel_booking.name",
+              "nativeQueryRef": "name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "hotel_booking"
+                    }
+                  },
+                  "Property": "phone-number"
+                }
+              },
+              "queryRef": "hotel_booking.phone-number",
+              "nativeQueryRef": "phone-number"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "writeBack": [
+        {
+          "properties": {
+            "target": {
+              "expr": {
+                "Literal": {
+                  "Value": "'reservation_notes'"
+                }
+              }
+            },
+            "keyColumn": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Phone Number'"
+                }
+              }
+            },
+            "enable": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnFormatting": [
+        {
+          "properties": {
+            "editable": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "hotel_booking.name"
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

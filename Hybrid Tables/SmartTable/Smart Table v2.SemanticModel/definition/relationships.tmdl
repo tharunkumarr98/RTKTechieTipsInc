@@ -1,0 +1,5 @@
+relationship 5bbaca66-1da2-413f-a46f-0332ae0ee55b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: hotel_booking.reservation_status_date
+	toColumn: LocalDateTable_24e3ac04-5515-498d-b566-ce858a3974d4.Date
+

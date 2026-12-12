@@ -1,0 +1,29 @@
+{
+  "version": "2.2.2.0",
+  "author": {
+    "name": "Tharun Kumar Ravikrindhi",
+    "email": "tharunkumarr98@gmail.com"
+  },
+  "resources": [
+    {
+      "resourceId": "rId0",
+      "sourceType": 5,
+      "file": "resources/techietipsSmartTable899312B9207D465EAE4AAADFBEEC0F80.pbiviz.json"
+    }
+  ],
+  "visual": {
+    "guid": "techietipsSmartTable899312B9207D465EAE4AAADFBEEC0F80",
+    "name": "techietipsSmartTable",
+    "displayName": "TechieTips Smart Table",
+    "version": "2.2.2.0",
+    "description": "Data grid with Excel-style per-column filter menus, global search, sortable and resizable columns, row numbers and keyboard navigation. Runs entirely client-side; declares no web-access privileges, so no data can leave the browser sandbox.",
+    "supportUrl": "https://techietips.co.in",
+    "gitHubUrl": "",
+    "visualClassName": "Visual"
+  },
+  "metadata": {
+    "pbivizjson": {
+      "resourceId": "rId0"
+    }
+  }
+}

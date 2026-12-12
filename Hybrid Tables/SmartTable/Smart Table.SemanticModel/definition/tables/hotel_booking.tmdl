@@ -1,0 +1,366 @@
+table hotel_booking
+	lineageTag: b843ca09-2fea-4e4d-90cd-b94deea205db
+
+	measure 'Average Lead Time' = ```
+			AVERAGE(hotel_booking[lead_time]) 
+			```
+		lineageTag: f075e4d2-82a1-42e2-969f-17281f484692
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Lead Time Column Name' = "Lead Time " & UNICHAR(10) & "(Avg: " & UNICHAR(10) & FORMAT([Average Lead Time],"0.00")  & ")"
+		lineageTag: aa92c41b-08dd-4939-919d-86ea851ff36c
+
+	measure 'Average Room Nights' = ```
+			AVERAGE(hotel_booking[stays_in_week_nights]) 
+			```
+		lineageTag: ea8eb763-2852-4d66-93d6-bd24103f12e2
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Room Nights Column Name' = ```
+			"Room Nights " & UNICHAR(10) & "(Avg: " & UNICHAR(10) & FORMAT([Average Room Nights],"0.00")  & ")" 
+			```
+		lineageTag: 5cc8584f-1f03-4e81-9276-48cefd088ca1
+
+	measure 'Average ADR' = ```
+			AVERAGE(hotel_booking[adr])  
+			```
+		lineageTag: 36c780a5-4c38-4b3e-8e75-5a3668a922f4
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'ADR Column Name' = ```
+			"ADR" & UNICHAR(10) & "(Avg: " & UNICHAR(10) & FORMAT([Average ADR],"0.00")  & ")" 
+			```
+		lineageTag: 4321fb8c-ff3e-40c6-9dd5-98d819d8661f
+
+	column hotel
+		dataType: string
+		lineageTag: 2db6aa32-0c87-4e21-bdae-7da674de69a5
+		summarizeBy: none
+		sourceColumn: hotel
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_canceled
+		dataType: int64
+		formatString: 0
+		lineageTag: 3ff9eacb-dc64-4982-a22f-9a38281cb7bb
+		summarizeBy: sum
+		sourceColumn: is_canceled
+
+		annotation SummarizationSetBy = Automatic
+
+	column lead_time
+		dataType: int64
+		formatString: 0
+		lineageTag: 77a5596f-1834-43c1-a345-b6067add07c0
+		summarizeBy: sum
+		sourceColumn: lead_time
+
+		annotation SummarizationSetBy = Automatic
+
+	column arrival_date_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 564f4c65-9914-489b-bbde-ece2e915eff1
+		summarizeBy: sum
+		sourceColumn: arrival_date_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column arrival_date_month
+		dataType: string
+		lineageTag: bce06a2f-5fa3-44fd-a999-a19915299c5e
+		summarizeBy: none
+		sourceColumn: arrival_date_month
+
+		annotation SummarizationSetBy = Automatic
+
+	column arrival_date_week_number
+		dataType: int64
+		formatString: 0
+		lineageTag: 04123d4d-5b92-4b79-86eb-b20a848a65e4
+		summarizeBy: sum
+		sourceColumn: arrival_date_week_number
+
+		annotation SummarizationSetBy = Automatic
+
+	column arrival_date_day_of_month
+		dataType: int64
+		formatString: 0
+		lineageTag: 194f4a1d-6fc2-4027-8d44-6ed44b5524a4
+		summarizeBy: sum
+		sourceColumn: arrival_date_day_of_month
+
+		annotation SummarizationSetBy = Automatic
+
+	column stays_in_weekend_nights
+		dataType: int64
+		formatString: 0
+		lineageTag: 16b4a7db-1227-4f61-9f45-b755463d1779
+		summarizeBy: sum
+		sourceColumn: stays_in_weekend_nights
+
+		annotation SummarizationSetBy = Automatic
+
+	column stays_in_week_nights
+		dataType: int64
+		formatString: 0
+		lineageTag: c23a4fb2-a35c-40ed-83b3-21648d0dd118
+		summarizeBy: sum
+		sourceColumn: stays_in_week_nights
+
+		annotation SummarizationSetBy = Automatic
+
+	column adults
+		dataType: int64
+		formatString: 0
+		lineageTag: 57e6c11d-b2f9-4475-a2d8-02b991a2c1bf
+		summarizeBy: sum
+		sourceColumn: adults
+
+		annotation SummarizationSetBy = Automatic
+
+	column children
+		dataType: int64
+		formatString: 0
+		lineageTag: 324bac9c-9b23-4b36-a095-47b0a34a4180
+		summarizeBy: sum
+		sourceColumn: children
+
+		annotation SummarizationSetBy = Automatic
+
+	column babies
+		dataType: int64
+		formatString: 0
+		lineageTag: 31bae178-5856-4508-bee7-ee4fb18a7ef3
+		summarizeBy: sum
+		sourceColumn: babies
+
+		annotation SummarizationSetBy = Automatic
+
+	column meal
+		dataType: string
+		lineageTag: cba903ed-f03a-46e9-9d2e-89f34e51d95a
+		summarizeBy: none
+		sourceColumn: meal
+
+		annotation SummarizationSetBy = Automatic
+
+	column country
+		dataType: string
+		lineageTag: 0c299ac0-02ad-47ff-bde8-7161916b2df7
+		summarizeBy: none
+		sourceColumn: country
+
+		annotation SummarizationSetBy = Automatic
+
+	column market_segment
+		dataType: string
+		lineageTag: 1a623c07-cc2d-4520-951e-680c197f6246
+		summarizeBy: none
+		sourceColumn: market_segment
+
+		annotation SummarizationSetBy = Automatic
+
+	column distribution_channel
+		dataType: string
+		lineageTag: 55e69df3-c419-438a-90cf-e9e9b900553d
+		summarizeBy: none
+		sourceColumn: distribution_channel
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_repeated_guest
+		dataType: int64
+		formatString: 0
+		lineageTag: 120e56cc-def4-4ed3-ad19-6d68188b4222
+		summarizeBy: sum
+		sourceColumn: is_repeated_guest
+
+		annotation SummarizationSetBy = Automatic
+
+	column previous_cancellations
+		dataType: int64
+		formatString: 0
+		lineageTag: 442df2f1-eef3-4bc5-bf42-64f23d3c18eb
+		summarizeBy: sum
+		sourceColumn: previous_cancellations
+
+		annotation SummarizationSetBy = Automatic
+
+	column previous_bookings_not_canceled
+		dataType: int64
+		formatString: 0
+		lineageTag: 5b4bcb1e-254c-4a81-9315-813e7f733fcc
+		summarizeBy: sum
+		sourceColumn: previous_bookings_not_canceled
+
+		annotation SummarizationSetBy = Automatic
+
+	column reserved_room_type
+		dataType: string
+		lineageTag: e2c3aae0-d4c8-4a13-a4e6-f3b2fb60efb6
+		summarizeBy: none
+		sourceColumn: reserved_room_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column assigned_room_type
+		dataType: string
+		lineageTag: 1368e57c-a260-451b-b9a0-720aa8206736
+		summarizeBy: none
+		sourceColumn: assigned_room_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column booking_changes
+		dataType: int64
+		formatString: 0
+		lineageTag: 7b1c69ee-d3f3-4fdb-8fd6-a19185a31e16
+		summarizeBy: sum
+		sourceColumn: booking_changes
+
+		annotation SummarizationSetBy = Automatic
+
+	column deposit_type
+		dataType: string
+		lineageTag: 6b6fd5d0-f6d3-4772-8c19-4ae30c56db55
+		summarizeBy: none
+		sourceColumn: deposit_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column agent
+		dataType: int64
+		formatString: 0
+		lineageTag: 80c2b064-390d-47d7-9bc1-c5298dcde60b
+		summarizeBy: sum
+		sourceColumn: agent
+
+		annotation SummarizationSetBy = Automatic
+
+	column company
+		dataType: int64
+		formatString: 0
+		lineageTag: c3a7449d-936e-4083-bf78-b4c78761f6be
+		summarizeBy: sum
+		sourceColumn: company
+
+		annotation SummarizationSetBy = Automatic
+
+	column days_in_waiting_list
+		dataType: int64
+		formatString: 0
+		lineageTag: 8ec44357-199b-4dc5-bb88-d5c982916c53
+		summarizeBy: sum
+		sourceColumn: days_in_waiting_list
+
+		annotation SummarizationSetBy = Automatic
+
+	column customer_type
+		dataType: string
+		lineageTag: 3bdd914c-6e0d-4cec-8591-95c7721b49ac
+		summarizeBy: none
+		sourceColumn: customer_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column adr
+		dataType: double
+		lineageTag: 73b601f9-090a-4207-837d-06f1dd14b92e
+		summarizeBy: sum
+		sourceColumn: adr
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column required_car_parking_spaces
+		dataType: int64
+		formatString: 0
+		lineageTag: e619ecb4-33ed-49df-b288-429f25bdf2a7
+		summarizeBy: sum
+		sourceColumn: required_car_parking_spaces
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_of_special_requests
+		dataType: int64
+		formatString: 0
+		lineageTag: e6ffa77f-380c-4cf9-a3ef-c7bd4c279be7
+		summarizeBy: sum
+		sourceColumn: total_of_special_requests
+
+		annotation SummarizationSetBy = Automatic
+
+	column reservation_status
+		dataType: string
+		lineageTag: 2c14b251-97c7-40b0-8e16-c20fc06a4ae8
+		summarizeBy: none
+		sourceColumn: reservation_status
+
+		annotation SummarizationSetBy = Automatic
+
+	column reservation_status_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: afcaf77f-6bf2-4b8f-aad4-16d59aef8171
+		summarizeBy: none
+		sourceColumn: reservation_status_date
+
+		variation Variation
+			isDefault
+			relationship: 5bbaca66-1da2-413f-a46f-0332ae0ee55b
+			defaultHierarchy: LocalDateTable_24e3ac04-5515-498d-b566-ce858a3974d4.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column name
+		dataType: string
+		lineageTag: d552c35f-8ca0-4bda-a9f1-44fabc353086
+		summarizeBy: none
+		sourceColumn: name
+
+		annotation SummarizationSetBy = Automatic
+
+	column email
+		dataType: string
+		lineageTag: c43af165-6ac3-463c-aa27-1d49fc41892c
+		summarizeBy: none
+		sourceColumn: email
+
+		annotation SummarizationSetBy = Automatic
+
+	column phone-number
+		dataType: string
+		lineageTag: 9e60b47b-a0e9-4170-b427-cde4fbbcded7
+		summarizeBy: none
+		sourceColumn: phone-number
+
+		annotation SummarizationSetBy = Automatic
+
+	column credit_card
+		dataType: string
+		lineageTag: c26e483b-6b52-4627-8d5c-ed96ba31d610
+		summarizeBy: none
+		sourceColumn: credit_card
+
+		annotation SummarizationSetBy = Automatic
+
+	partition hotel_booking = m
+		mode: import
+		source =
+				let
+				  Source = Csv.Document(File.Contents("C:\Users\RTKTechieTipsInc\Downloads\archive\hotel_booking.csv"), [Delimiter = ",", Columns = 36, QuoteStyle = QuoteStyle.None]),
+				  #"Promoted headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				  #"Changed column type" = Table.TransformColumnTypes(#"Promoted headers", {{"hotel", type text}, {"is_canceled", Int64.Type}, {"lead_time", Int64.Type}, {"arrival_date_year", Int64.Type}, {"arrival_date_month", type text}, {"arrival_date_week_number", Int64.Type}, {"arrival_date_day_of_month", Int64.Type}, {"stays_in_weekend_nights", Int64.Type}, {"stays_in_week_nights", Int64.Type}, {"adults", Int64.Type}, {"children", Int64.Type}, {"babies", Int64.Type}, {"meal", type text}, {"country", type text}, {"market_segment", type text}, {"distribution_channel", type text}, {"is_repeated_guest", Int64.Type}, {"previous_cancellations", Int64.Type}, {"previous_bookings_not_canceled", Int64.Type}, {"reserved_room_type", type text}, {"assigned_room_type", type text}, {"booking_changes", Int64.Type}, {"deposit_type", type text}, {"agent", Int64.Type}, {"company", Int64.Type}, {"days_in_waiting_list", Int64.Type}, {"customer_type", type text}, {"adr", type number}, {"required_car_parking_spaces", Int64.Type}, {"total_of_special_requests", Int64.Type}, {"reservation_status", type text}, {"reservation_status_date", type date}, {"name", type text}, {"email", type text}, {"phone-number", type text}, {"credit_card", type text}})
+				in
+				  #"Changed column type"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,24 @@
+expression Hostname = "lhgom4gvucfepofzm6gm4lr2mm-gls3ow64xbcedgdpruhfcewe5y.datawarehouse.fabric.microsoft.com" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 2ef7c90c-a54a-4682-bd6f-3465c521a195
+	queryGroup: DataSourceParameters
+
+	annotation PBI_ResultType = Text
+
+expression DatabaseName = "AdventureWorksDB" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: eaf804e1-6389-4c5b-ac4d-0603720f91d2
+	queryGroup: DataSourceParameters
+
+	annotation PBI_ResultType = Text
+
+expression RangeStart = #datetime(2025, 1, 1, 0, 0, 0) meta [IsParameterQuery=true, Type="DateTime", IsParameterQueryRequired=true]
+	lineageTag: f5503fe3-6932-46cb-bfbb-ce6f9fd77487
+	queryGroup: DataSourceParameters
+
+	annotation PBI_ResultType = DateTime
+
+expression RangeEnd = #datetime(2025, 2, 1, 0, 0, 0) meta [IsParameterQuery=true, Type="DateTime", IsParameterQueryRequired=true]
+	lineageTag: 996044ec-b8c7-4f60-a448-10c02327d781
+	queryGroup: DataSourceParameters
+
+	annotation PBI_ResultType = DateTime
+
