@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "The World of Peaches - Without How to Read"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "334aee25-dd6b-4fd1-8aac-f38e2d51351f"
+  }
+}
