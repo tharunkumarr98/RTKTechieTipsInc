@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "The World of Peaches - Welcome Tour Tutorial"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9b873cc4-7ed1-4013-96b9-3e58b22f43c0"
+  }
+}
